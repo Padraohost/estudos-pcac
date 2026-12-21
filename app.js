@@ -75,9 +75,9 @@ function construirTarefas() {
 
 /* ---------------- plano ---------------- */
 const BLOCOS = () => ([
-  { id: 'm', nome: 'Manhã', cap: CFG.manha ?? 180, ini: CFG.manhaIni || '08:00', fim: CFG.manhaFim || '11:00', temas: ['Língua Portuguesa', 'Realidade do Acre', 'Informática', 'Arquivologia', 'Noções de Administração', 'Edital verticalizado', 'Redação'] },
-  { id: 't', nome: 'Tarde', cap: CFG.tarde ?? 270, ini: CFG.tardeIni || '13:00', fim: CFG.tardeFim || '17:30', temas: ['Direito Penal', 'Direito Processual Penal', 'Legislação Penal Especial', 'Direito Constitucional', 'Direito Administrativo', 'Legislação Institucional', 'Aulões'] },
-  { id: 'n', nome: 'Noite', cap: CFG.noite ?? 270, ini: CFG.noiteIni || '19:30', fim: CFG.noiteFim || '00:00', temas: ['Contabilidade Geral', 'Estatística', 'Análise de Dados', 'Raciocínio Lógico', 'TI e Segurança da Informação', 'Prova Discursiva', 'Simulados'] },
+  { id: 'm', nome: 'Manhã', cap: CFG.manha ?? 180, ini: CFG.manhaIni || '08:00', fim: CFG.manhaFim || '11:00', temas: ['Língua Portuguesa', 'Realidade do Acre', 'Informática', 'Arquivologia', 'Noções de Administração', 'Edital verticalizado', 'Redação', 'Noções de Identificação', 'Criminologia Digital'] },
+  { id: 't', nome: 'Tarde', cap: CFG.tarde ?? 270, ini: CFG.tardeIni || '13:00', fim: CFG.tardeFim || '17:30', temas: ['Direito Penal', 'Direito Processual Penal', 'Legislação Penal Especial', 'Direito Constitucional', 'Direito Administrativo', 'Legislação Institucional', 'Aulões', 'Noções de Medicina e Odontologia Legal', 'Ciências Forenses e Medicina Legal', 'Criminalística e Documentoscopia', 'Criminologia e Vitimologia'] },
+  { id: 'n', nome: 'Noite', cap: CFG.noite ?? 270, ini: CFG.noiteIni || '19:30', fim: CFG.noiteFim || '00:00', temas: ['Contabilidade Geral', 'Estatística', 'Análise de Dados', 'Raciocínio Lógico', 'TI e Segurança da Informação', 'Prova Discursiva', 'Simulados', 'Biologia', 'Física', 'Química'] },
 ]);
 const ordenar = (a, b) => { for (let i = 0; i < 3; i++) { const d = (a.ord[i] || 0) - (b.ord[i] || 0); if (d) return d; } return (a.chunk || 0) - (b.chunk || 0); };
 
