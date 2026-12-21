@@ -1,0 +1,10 @@
+#pomo{position:fixed;left:12px;bottom:12px;z-index:15;background:var(--card);border:1px solid var(--linha);border-radius:14px;padding:8px 10px;box-shadow:0 6px 22px rgba(0,0,0,.45);min-width:150px;user-select:none}
+#pomo .pt{display:flex;align-items:center;gap:8px}
+#pomo .tempo{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:1px}
+#pomo .fase{font-size:11.5px;color:var(--mut)}
+#pomo.foco .tempo{color:var(--ac)}#pomo.pausa .tempo{color:var(--ok)}
+#pomo .bt{display:flex;gap:6px;margin-top:6px}#pomo .bt button{padding:4px 9px;font-size:12.5px}
+#pomo .min{background:none;border:0;color:var(--mut);padding:0 2px;font-size:16px;cursor:pointer;margin-left:auto}
+#pomo.mini{padding:4px 10px}#pomo.mini .fase,#pomo.mini .bt,#pomo.mini .cfg{display:none}#pomo.mini .tempo{font-size:18px}
+#pomo .cfg{display:none;margin-top:6px;font-size:12px;color:var(--mut)}#pomo .cfg.on{display:block}
+#pomo .cfg input{width:44px;background:var(--card2);border:1px solid var(--linha);border-radius:6px;padding:2px 4px}
