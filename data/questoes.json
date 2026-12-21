@@ -1,0 +1,955 @@
+{
+ "questoes": [
+  {
+   "tema": "Legislação Institucional",
+   "topico": "Lei 14.735/2023 — chefia",
+   "enunciado": "A Lei nº 14.735/2023 (Lei Orgânica Nacional das Polícias Civis) estabelece normas gerais aplicáveis a todas as polícias civis do país. Durante a elaboração da lei orgânica de determinado estado, um grupo de servidores discutiu quem pode dirigir a instituição e como se dá a escolha do dirigente.\n\nDe acordo com a referida lei, a polícia civil é dirigida por:",
+   "alts": {
+    "A": "delegado de polícia aposentado, escolhido pelo Secretário de Segurança Pública.",
+    "B": "delegado de polícia em atividade e da classe mais elevada, nomeado pelo governador.",
+    "C": "qualquer integrante da carreira policial, eleito pelos pares.",
+    "D": "oficial investigador de polícia com mais de dez anos de carreira, indicado pelo Ministério Público.",
+    "E": "delegado de polícia de qualquer classe, nomeado pelo Secretário de Segurança Pública."
+   },
+   "gab": "B",
+   "explicacao": "A polícia civil é dirigida por delegado de polícia em atividade e da classe mais elevada, nomeado pelo governador. Pegadinha clássica: delegado aposentado, qualquer classe ou nomeação pelo Secretário estão errados.",
+   "fonte": "Lei 14.735/2023 (apostila OI, cap. 15.1).",
+   "id": "q001"
+  },
+  {
+   "tema": "Legislação Institucional",
+   "topico": "Lei 14.735/2023 — ingresso",
+   "enunciado": "Em edital de concurso para polícia civil estadual, constou, para o cargo de oficial investigador de polícia, a exigência de diploma de graduação em qualquer área. Um candidato, bacharel em Administração, questionou se poderia se inscrever.\n\nSegundo a Lei nº 14.735/2023, para o cargo de oficial investigador de polícia é exigido:",
+   "alts": {
+    "A": "bacharelado em Direito e três anos de atividade jurídica ou policial.",
+    "B": "diploma de ensino médio completo e curso de formação.",
+    "C": "diploma de ensino superior completo, em nível de graduação, em qualquer área, reconhecido pelo MEC.",
+    "D": "diploma de graduação em Segurança Pública, reconhecido pelo MEC.",
+    "E": "pós-graduação em área criminal, reconhecida pelo MEC."
+   },
+   "gab": "C",
+   "explicacao": "Para oficial investigador exige-se graduação em qualquer área reconhecida pelo MEC. A exigência de bacharelado em Direito e 3 anos de atividade jurídica ou policial é do delegado.",
+   "fonte": "Lei 14.735/2023, art. 20, § 1º.",
+   "id": "q002"
+  },
+  {
+   "tema": "Legislação Institucional",
+   "topico": "Lei 14.735/2023 — cargos",
+   "enunciado": "A lei orgânica nacional lista os cargos que integram o quadro de servidores da polícia civil, todos com atribuições de nível superior. Considere as afirmativas a seguir.\n\nI. Delegado de polícia e oficial investigador de polícia integram o quadro.\nII. O perito oficial criminal integra o quadro se o órgão central de perícia oficial de natureza criminal estiver integrado na estrutura da polícia civil.\nIII. A lei nacional exige carteira nacional de habilitação como requisito geral de ingresso.\n\nEstá(ão) correta(s):",
+   "alts": {
+    "A": "apenas I.",
+    "B": "apenas III.",
+    "C": "apenas I e II.",
+    "D": "apenas II e III.",
+    "E": "I, II e III."
+   },
+   "gab": "C",
+   "explicacao": "I e II reproduzem o art. 19. A III é falsa: a lei nacional não exige CNH como requisito geral; a exigência, no Acre, vem de lei estadual e do edital.",
+   "fonte": "Lei 14.735/2023, arts. 19 e 20.",
+   "id": "q003"
+  },
+  {
+   "tema": "Legislação Institucional",
+   "topico": "Lei 14.735/2023 — custódia",
+   "enunciado": "Após a lavratura de um auto de prisão em flagrante em delegacia da polícia civil, o preso permaneceu por dois dias nas dependências da unidade, sem qualquer fundamentação por parte da autoridade.\n\nA conduta está em desacordo com a Lei nº 14.735/2023, que:",
+   "alts": {
+    "A": "autoriza a custódia provisória em prédios das polícias civis sempre que não houver vaga no sistema prisional.",
+    "B": "veda a custódia de preso e de adolescente infrator, ainda que provisória, em prédios das polícias civis, salvo interesse fundamentado na investigação.",
+    "C": "veda a custódia de presos apenas quando maiores de 70 anos.",
+    "D": "permite a custódia por até trinta dias, independentemente de motivação.",
+    "E": "veda a custódia apenas de adolescentes infratores, sendo livre a de adultos."
+   },
+   "gab": "B",
+   "explicacao": "O art. 40 veda a custódia, ainda que provisória, em prédios das polícias civis, salvo interesse fundamentado na investigação. A delegacia não é carceragem.",
+   "fonte": "Lei 14.735/2023, art. 40.",
+   "id": "q004"
+  },
+  {
+   "tema": "Legislação Institucional",
+   "topico": "LC 496/2025 — carreira",
+   "enunciado": "Em 2025, a Lei Complementar estadual nº 496 alterou a organização da carreira da Polícia Civil do Acre.\n\nSobre essa alteração, é correto afirmar que:",
+   "alts": {
+    "A": "extinguiu o cargo de papiloscopista policial.",
+    "B": "unificou os cargos de escrivão de polícia e de agente de polícia sob a denominação de oficial investigador de polícia.",
+    "C": "criou o cargo de delegado-geral adjunto.",
+    "D": "transferiu a perícia criminal para a Secretaria de Segurança.",
+    "E": "revogou integralmente a LC 129/2004."
+   },
+   "gab": "B",
+   "explicacao": "A LC 496/2025 unificou escrivão e agente sob o nome oficial investigador de polícia, mantendo direitos, deveres e regime disciplinar da LC 129/2004. A carreira passou a ter seis categorias, entre elas o papiloscopista policial.",
+   "fonte": "Apostila OI, cap. 15.2 (LC 129/2004 com alterações da LC 496/2025).",
+   "id": "q005"
+  },
+  {
+   "tema": "Legislação Institucional",
+   "topico": "LC 129/2004 — estrutura",
+   "enunciado": "A Lei Orgânica da Polícia Civil do Acre (LC nº 129/2004) divide-se em duas grandes partes.\n\nCorresponde à segunda parte, o Livro II:",
+   "alts": {
+    "A": "à organização e ao funcionamento da instituição, com seus órgãos superiores e de execução.",
+    "B": "às funções institucionais básicas da Polícia Civil.",
+    "C": "ao Estatuto dos Policiais Civis, com carreira, cargos, ingresso, direitos, deveres e regime disciplinar.",
+    "D": "à estrutura das delegacias e dos núcleos regionais.",
+    "E": "aos símbolos da instituição e ao Conselho Superior."
+   },
+   "gab": "C",
+   "explicacao": "O Livro I trata da instituição (funções básicas e organização); o Livro II é o Estatuto dos Policiais Civis.",
+   "fonte": "Apostila OI, cap. 15.2.",
+   "id": "q006"
+  },
+  {
+   "tema": "Direito Constitucional",
+   "topico": "Art. 144 — órgãos",
+   "enunciado": "A Constituição Federal de 1988 dedica um capítulo à segurança pública, definida como dever do Estado, direito e responsabilidade de todos, exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio.\n\nNos termos do art. 144 da CF, a segurança pública é exercida por meio dos seguintes órgãos:",
+   "alts": {
+    "A": "Polícia Federal, Polícia Rodoviária Federal, Polícia Ferroviária Federal, polícias civis, polícias militares e corpos de bombeiros militares, polícias penais federal, estaduais e distrital.",
+    "B": "apenas Polícia Federal, polícias civis e polícias militares.",
+    "C": "Forças Armadas, Polícia Federal e polícias civis.",
+    "D": "Ministério Público, polícias civis e Defensoria Pública.",
+    "E": "Polícia Federal, guardas municipais e Forças Armadas."
+   },
+   "gab": "A",
+   "explicacao": "O art. 144 lista PF, PRF, PFF, polícias civis, polícias militares e corpos de bombeiros militares e polícias penais. As Forças Armadas têm capítulo próprio (art. 142).",
+   "fonte": "CF, art. 144, I a VI.",
+   "id": "q007"
+  },
+  {
+   "tema": "Direito Constitucional",
+   "topico": "Art. 144, § 4º",
+   "enunciado": "Um policial civil foi questionado, durante palestra, sobre quem exerce as funções de polícia judiciária e a apuração de infrações penais nos estados.\n\nSegundo o art. 144, § 4º, da CF, às polícias civis, dirigidas por delegados de polícia de carreira, incumbem:",
+   "alts": {
+    "A": "as funções de polícia judiciária e a apuração de infrações penais, exceto as militares, ressalvada a competência da União.",
+    "B": "o policiamento ostensivo e a preservação da ordem pública.",
+    "C": "a execução de atividades de defesa civil.",
+    "D": "o patrulhamento ostensivo das rodovias estaduais.",
+    "E": "a apuração das infrações penais militares."
+   },
+   "gab": "A",
+   "explicacao": "Polícia civil: polícia judiciária e apuração de infrações penais, exceto as militares, ressalvada a competência da União. Policiamento ostensivo é da PM.",
+   "fonte": "CF, art. 144, § 4º.",
+   "id": "q008"
+  },
+  {
+   "tema": "Direito Constitucional",
+   "topico": "Art. 37 — princípios",
+   "enunciado": "A Administração Pública direta e indireta de qualquer dos Poderes da União, dos estados, do Distrito Federal e dos municípios obedecerá a princípios expressos no caput do art. 37 da Constituição Federal.\n\nSão princípios expressos no caput do art. 37:",
+   "alts": {
+    "A": "legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+    "B": "legalidade, razoabilidade, moralidade, publicidade e eficiência.",
+    "C": "legalidade, supremacia do interesse público, moralidade, publicidade e eficiência.",
+    "D": "legalidade, impessoalidade, motivação, publicidade e eficiência.",
+    "E": "legalidade, finalidade, moralidade, publicidade e economicidade."
+   },
+   "gab": "A",
+   "explicacao": "Memorize LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade, Eficiência. Razoabilidade, motivação e supremacia do interesse público são princípios implícitos ou legais.",
+   "fonte": "CF, art. 37, caput.",
+   "id": "q009"
+  },
+  {
+   "tema": "Direito Constitucional",
+   "topico": "Art. 37 — acesso a cargos",
+   "enunciado": "Sobre o acesso a cargos, empregos e funções públicas, previsto no art. 37 da Constituição Federal, assinale a alternativa correta.",
+   "alts": {
+    "A": "Os cargos, empregos e funções públicas são acessíveis apenas aos brasileiros natos.",
+    "B": "A investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, ressalvadas as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração.",
+    "C": "O prazo de validade do concurso público é de até cinco anos, não admitindo prorrogação.",
+    "D": "As funções de confiança são exercidas por qualquer pessoa, independentemente de vínculo efetivo.",
+    "E": "Os cargos em comissão destinam-se a funções de execução, não de direção, chefia e assessoramento."
+   },
+   "gab": "B",
+   "explicacao": "Art. 37, II: concurso de provas ou provas e títulos, ressalvadas as nomeações para cargo em comissão. A validade é de até 2 anos, prorrogável uma vez por igual período (III). As funções de confiança são exclusivas de servidores efetivos (V).",
+   "fonte": "CF, art. 37, I, II, III e V.",
+   "id": "q010"
+  },
+  {
+   "tema": "Direito Constitucional",
+   "topico": "Art. 5º — remédios",
+   "enunciado": "Um cidadão teve negado, sem fundamentação, o acesso a informações sobre sua própria pessoa constantes de registros de órgão público.\n\nO instrumento constitucional adequado para assegurar o conhecimento dessas informações é:",
+   "alts": {
+    "A": "mandado de segurança coletivo.",
+    "B": "habeas corpus.",
+    "C": "habeas data.",
+    "D": "ação popular.",
+    "E": "mandado de injunção."
+   },
+   "gab": "C",
+   "explicacao": "Habeas data (art. 5º, LXXII): conhecimento ou retificação de informações da própria pessoa constantes de registros de entidades governamentais ou de caráter público. Habeas corpus protege a liberdade de locomoção.",
+   "fonte": "CF, art. 5º, LXXII.",
+   "id": "q011"
+  },
+  {
+   "tema": "Direito Constitucional",
+   "topico": "Art. 5º — prisão",
+   "enunciado": "Em uma abordagem policial, um suspeito foi preso em flagrante delito. A respeito das garantias constitucionais do preso, é correto afirmar que:",
+   "alts": {
+    "A": "a prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada.",
+    "B": "o preso não tem direito de permanecer calado, devendo colaborar com a investigação.",
+    "C": "ninguém será preso senão por ordem escrita e fundamentada de autoridade judiciária competente, sem nenhuma exceção.",
+    "D": "o preso será informado de seus direitos, mas a assistência da família é facultativa e desnecessária.",
+    "E": "a identificação do responsável pela prisão é dispensada em caso de flagrante."
+   },
+   "gab": "A",
+   "explicacao": "Art. 5º, LXII: a prisão e o local serão comunicados imediatamente ao juiz e à família. O preso tem direito ao silêncio (LXIII). A ordem escrita tem exceção: flagrante delito e transgressão militar ou crime propriamente militar (LXI). O preso tem direito à identificação dos responsáveis pela prisão (LXIV).",
+   "fonte": "CF, art. 5º, LXI a LXIV.",
+   "id": "q012"
+  },
+  {
+   "tema": "Direito Administrativo",
+   "topico": "Atributos do ato",
+   "enunciado": "Determinado servidor público praticou ato administrativo que produziu efeitos imediatos. Considere os atributos do ato administrativo.\n\nA presunção de legitimidade, que faz o ato valer até prova em contrário, é atributo que:",
+   "alts": {
+    "A": "impede que o ato seja questionado judicialmente.",
+    "B": "é absoluta, não admitindo prova em contrário.",
+    "C": "é relativa (juris tantum), admitindo prova em contrário por quem o contesta.",
+    "D": "só existe nos atos vinculados.",
+    "E": "só existe nos atos praticados pelo chefe do Poder Executivo."
+   },
+   "gab": "C",
+   "explicacao": "A presunção de legitimidade é relativa: vale até prova em contrário, e o ônus de provar a ilegalidade é de quem contesta.",
+   "fonte": "Doutrina — atributos do ato administrativo.",
+   "id": "q013"
+  },
+  {
+   "tema": "Direito Administrativo",
+   "topico": "Poderes administrativos",
+   "enunciado": "O poder administrativo que permite à Administração distribuir e escalonar funções de seus órgãos, ordenar e rever a atuação de seus agentes, estabelecendo relação de subordinação, é o poder:",
+   "alts": {
+    "A": "de polícia.",
+    "B": "regulamentar.",
+    "C": "hierárquico.",
+    "D": "disciplinar.",
+    "E": "discricionário."
+   },
+   "gab": "C",
+   "explicacao": "Poder hierárquico: organizar, ordenar, coordenar, controlar e corrigir a atividade dos agentes. O poder disciplinar apura infrações e aplica sanções a quem está sujeito à disciplina do órgão.",
+   "fonte": "Doutrina — poderes administrativos.",
+   "id": "q014"
+  },
+  {
+   "tema": "Direito Administrativo",
+   "topico": "Acumulação de cargos",
+   "enunciado": "A Constituição Federal veda a acumulação remunerada de cargos públicos, ressalvados, quando houver compatibilidade de horários, os casos taxativamente previstos. Assinale a alternativa que apresenta casos de acumulação permitida.",
+   "alts": {
+    "A": "três cargos de professor.",
+    "B": "um cargo de professor com outro técnico ou científico, dois cargos de professor, ou dois cargos ou empregos privativos de profissionais de saúde com profissões regulamentadas.",
+    "C": "dois cargos de natureza policial.",
+    "D": "um cargo de delegado com um de juiz.",
+    "E": "qualquer combinação de dois cargos, desde que haja compatibilidade de horários."
+   },
+   "gab": "B",
+   "explicacao": "Art. 37, XVI: as exceções são (a) dois cargos de professor; (b) um de professor com outro técnico ou científico; (c) dois cargos ou empregos privativos de profissionais de saúde com profissões regulamentadas.",
+   "fonte": "CF, art. 37, XVI.",
+   "id": "q015"
+  },
+  {
+   "tema": "Direito Penal",
+   "topico": "Princípio da legalidade",
+   "enunciado": "O art. 1º do Código Penal dispõe: “Não há crime sem lei anterior que o defina. Não há pena sem prévia cominação legal.”\n\nO dispositivo consagra o princípio:",
+   "alts": {
+    "A": "da insignificância.",
+    "B": "da legalidade ou da reserva legal.",
+    "C": "da lesividade.",
+    "D": "da proporcionalidade.",
+    "E": "da culpabilidade."
+   },
+   "gab": "B",
+   "explicacao": "Nullum crimen, nulla poena sine lege: princípio da legalidade (reserva legal). Também está no art. 5º, XXXIX, da CF.",
+   "fonte": "CP, art. 1º; CF, art. 5º, XXXIX.",
+   "id": "q016"
+  },
+  {
+   "tema": "Direito Penal",
+   "topico": "Legítima defesa",
+   "enunciado": "Para que se configure a legítima defesa, nos termos do art. 25 do Código Penal, é necessário que o agente, usando moderadamente dos meios necessários, repila injusta agressão, atual ou iminente, a direito seu ou de outrem.\n\nNão configura requisito da legítima defesa:",
+   "alts": {
+    "A": "agressão injusta.",
+    "B": "agressão atual ou iminente.",
+    "C": "uso moderado dos meios necessários.",
+    "D": "agressão futura e incerta.",
+    "E": "proteção de direito próprio ou de terceiro."
+   },
+   "gab": "D",
+   "explicacao": "A agressão deve ser atual ou iminente. Agressão futura e incerta não autoriza legítima defesa.",
+   "fonte": "CP, art. 25.",
+   "id": "q017"
+  },
+  {
+   "tema": "Direito Penal",
+   "topico": "Tempo do crime",
+   "enunciado": "Um agente efetuou disparos em 10/03, e a vítima morreu em 20/03. Segundo a teoria adotada pelo Código Penal quanto ao tempo do crime (art. 4º), considera-se praticado o crime no momento:",
+   "alts": {
+    "A": "do resultado, ou seja, 20/03.",
+    "B": "da ação ou omissão, ainda que outro seja o momento do resultado, ou seja, 10/03.",
+    "C": "da média entre a ação e o resultado.",
+    "D": "da data em que a autoridade tomou conhecimento.",
+    "E": "da data da denúncia."
+   },
+   "gab": "B",
+   "explicacao": "O CP adota a teoria da atividade (art. 4º): considera-se praticado o crime no momento da ação ou omissão, ainda que outro seja o do resultado. Para o lugar do crime (art. 6º), adota-se a teoria da ubiquidade.",
+   "fonte": "CP, art. 4º.",
+   "id": "q018"
+  },
+  {
+   "tema": "Direito Penal",
+   "topico": "Concurso de crimes",
+   "enunciado": "No concurso material de crimes, previsto no art. 69 do Código Penal, o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes. Nesse caso, aplicam-se:",
+   "alts": {
+    "A": "somente a pena do crime mais grave.",
+    "B": "a pena do crime mais grave aumentada de um sexto até a metade.",
+    "C": "cumulativamente as penas privativas de liberdade em que haja incorrido.",
+    "D": "a pena do crime mais leve, diminuída de um terço.",
+    "E": "apenas a pena de multa."
+   },
+   "gab": "C",
+   "explicacao": "Concurso material: soma das penas (cúmulo material). No concurso formal próprio e na continuidade delitiva, aplica-se a exasperação.",
+   "fonte": "CP, art. 69.",
+   "id": "q019"
+  },
+  {
+   "tema": "Direito Processual Penal",
+   "topico": "Inquérito policial",
+   "enunciado": "O inquérito policial é procedimento administrativo destinado à apuração de infração penal e de sua autoria. A respeito de suas características, é correto afirmar que o inquérito policial:",
+   "alts": {
+    "A": "é peça indispensável ao oferecimento da denúncia.",
+    "B": "é regido pelo contraditório e pela ampla defesa plenos.",
+    "C": "é procedimento escrito, de caráter inquisitivo e dispensável.",
+    "D": "pode ser arquivado pela autoridade policial.",
+    "E": "é presidido pelo Ministério Público."
+   },
+   "gab": "C",
+   "explicacao": "O IP é escrito, inquisitivo e dispensável (o MP pode denunciar com outros elementos); o sigilo é relativo. A autoridade policial não pode mandar arquivar o inquérito (CPP, art. 17).",
+   "fonte": "CPP, arts. 4º a 23.",
+   "id": "q020"
+  },
+  {
+   "tema": "Direito Processual Penal",
+   "topico": "Prazo do inquérito",
+   "enunciado": "Segundo o Código de Processo Penal, estando o indiciado preso, o inquérito policial deverá terminar no prazo de:",
+   "alts": {
+    "A": "5 dias.",
+    "B": "10 dias, contados do dia em que se executar a ordem de prisão.",
+    "C": "30 dias.",
+    "D": "15 dias, prorrogáveis por mais 15.",
+    "E": "60 dias."
+   },
+   "gab": "B",
+   "explicacao": "CPP, art. 10: preso, 10 dias contados do dia da execução da ordem de prisão; solto, 30 dias, prorrogáveis. Leis especiais têm prazos próprios (confira o texto vigente antes de cobrar este tema em simulados mais avançados).",
+   "fonte": "CPP, art. 10.",
+   "id": "q021"
+  },
+  {
+   "tema": "Legislação Penal Especial",
+   "topico": "Tortura — Lei 9.455/1997",
+   "enunciado": "A Lei nº 9.455/1997 define os crimes de tortura. Segundo seu art. 1º, I, constitui crime de tortura constranger alguém com emprego de violência ou grave ameaça, causando-lhe sofrimento físico ou mental, com o fim de:",
+   "alts": {
+    "A": "apenas obter informação, declaração ou confissão da vítima.",
+    "B": "obter informação, declaração ou confissão; provocar ação ou omissão de natureza criminosa; ou em razão de discriminação racial ou religiosa.",
+    "C": "exclusivamente aplicar castigo pessoal.",
+    "D": "somente impedir fuga de preso.",
+    "E": "fins estritamente políticos."
+   },
+   "gab": "B",
+   "explicacao": "Art. 1º, I: (a) obter informação, declaração ou confissão; (b) provocar ação ou omissão de natureza criminosa; (c) em razão de discriminação racial ou religiosa. Há ainda a tortura-castigo (II) e as formas equiparadas.",
+   "fonte": "Lei 9.455/1997, art. 1º.",
+   "id": "q022"
+  },
+  {
+   "tema": "Legislação Penal Especial",
+   "topico": "Tortura — efeitos da condenação",
+   "enunciado": "De acordo com a Lei nº 9.455/1997, a condenação por crime de tortura acarreta:",
+   "alts": {
+    "A": "a perda do cargo, função ou emprego público e a interdição para seu exercício pelo dobro do prazo da pena aplicada.",
+    "B": "apenas multa.",
+    "C": "a perda do cargo apenas se a pena for superior a 8 anos.",
+    "D": "nenhum efeito sobre o cargo público.",
+    "E": "a suspensão do cargo por seis meses."
+   },
+   "gab": "A",
+   "explicacao": "Art. 1º, § 5º: a condenação acarretará a perda do cargo, função ou emprego público e a interdição para seu exercício pelo dobro do prazo da pena aplicada.",
+   "fonte": "Lei 9.455/1997, art. 1º, § 5º.",
+   "id": "q023"
+  },
+  {
+   "tema": "Legislação Penal Especial",
+   "topico": "Abuso de autoridade — Lei 13.869/2019",
+   "enunciado": "Nos termos da Lei nº 13.869/2019, os crimes de abuso de autoridade só se configuram quando o agente age com a finalidade específica de:",
+   "alts": {
+    "A": "prejudicar outrem ou beneficiar a si mesmo ou a terceiro, ou ainda por mero capricho ou satisfação pessoal.",
+    "B": "apenas obter vantagem econômica.",
+    "C": "qualquer finalidade, incluindo a divergência na interpretação de lei.",
+    "D": "somente promover perseguição política.",
+    "E": "apenas cumprir ordem superior ilegal."
+   },
+   "gab": "A",
+   "explicacao": "O art. 1º, § 1º, exige a finalidade específica: prejudicar outrem, beneficiar a si ou a terceiro, ou agir por mero capricho ou satisfação pessoal. O § 2º afasta o crime em caso de mera divergência na interpretação de lei ou na avaliação de fatos e provas.",
+   "fonte": "Lei 13.869/2019, art. 1º, §§ 1º e 2º.",
+   "id": "q024"
+  },
+  {
+   "tema": "Legislação Penal Especial",
+   "topico": "Identificação criminal — Lei 12.037/2009",
+   "enunciado": "Segundo a Lei nº 12.037/2009, o civilmente identificado:",
+   "alts": {
+    "A": "não será submetido a identificação criminal em nenhuma hipótese.",
+    "B": "não será submetido a identificação criminal, salvo nas hipóteses previstas na lei.",
+    "C": "será sempre submetido a identificação criminal.",
+    "D": "somente será identificado criminalmente se for estrangeiro.",
+    "E": "somente será identificado se maior de 60 anos."
+   },
+   "gab": "B",
+   "explicacao": "Art. 1º: o civilmente identificado não será submetido a identificação criminal, salvo nos casos previstos na lei (por exemplo, documento com rasuras, indícios de falsificação, ou quando essencial às investigações, por despacho da autoridade judiciária).",
+   "fonte": "Lei 12.037/2009, arts. 1º a 3º.",
+   "id": "q025"
+  },
+  {
+   "tema": "Língua Portuguesa",
+   "topico": "Concordância verbal",
+   "enunciado": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão.",
+   "alts": {
+    "A": "Fazem dois anos que o investigador assumiu o caso.",
+    "B": "Houveram muitas ocorrências na madrugada.",
+    "C": "Devem haver novas provas no processo.",
+    "D": "Faz dois anos que o investigador assumiu o caso.",
+    "E": "Existe muitas evidências contra o suspeito."
+   },
+   "gab": "D",
+   "explicacao": "Verbos que indicam tempo decorrido (fazer) e o verbo haver no sentido de existir são impessoais: ficam na 3ª pessoa do singular (e o auxiliar de haver também: “Deve haver”). O verbo existir concorda com o sujeito: Existem muitas evidências.",
+   "fonte": "Gramática normativa.",
+   "id": "q026"
+  },
+  {
+   "tema": "Língua Portuguesa",
+   "topico": "Crase",
+   "enunciado": "Assinale a alternativa em que o uso do acento indicativo de crase é obrigatório.",
+   "alts": {
+    "A": "O delegado referiu-se a Maria.",
+    "B": "Vou a pé até a delegacia.",
+    "C": "O oficial entregou o relatório à chefia.",
+    "D": "Ele começou a falar.",
+    "E": "Fiz referência a todas as testemunhas."
+   },
+   "gab": "C",
+   "explicacao": "Entregou (a) + a chefia: preposição + artigo = à chefia. Em A, nome próprio sem artigo dispensa crase; em B, “a pé” é locução; em D, “a” antes de verbo; em E, antes de “todas” não há artigo.",
+   "fonte": "Gramática normativa — crase.",
+   "id": "q027"
+  },
+  {
+   "tema": "Língua Portuguesa",
+   "topico": "Pontuação",
+   "enunciado": "Em qual alternativa a vírgula está empregada de forma INCORRETA, segundo a norma-padrão?",
+   "alts": {
+    "A": "O inquérito, que foi instaurado ontem, será concluído em breve.",
+    "B": "Os policiais chegaram ao local, e isolaram a área.",
+    "C": "Quando o delegado chegou, a perícia já havia começado.",
+    "D": "A testemunha, segundo o relato, viu o suspeito fugir.",
+    "E": "Maria, venha até aqui."
+   },
+   "gab": "B",
+   "explicacao": "Em B, não se separa por vírgula orações coordenadas aditivas com o mesmo sujeito introduzidas por “e” (os policiais chegaram e isolaram). As demais usam a vírgula corretamente (adjetiva explicativa, adverbial anteposta, intercalação, vocativo).",
+   "fonte": "Gramática normativa — pontuação.",
+   "id": "q028"
+  },
+  {
+   "tema": "Raciocínio Lógico",
+   "topico": "Proposições",
+   "enunciado": "Considere a proposição composta: “Se o suspeito foi preso, então o inquérito foi instaurado.” Sabendo que essa proposição é verdadeira e que o inquérito NÃO foi instaurado, conclui-se que:",
+   "alts": {
+    "A": "o suspeito foi preso.",
+    "B": "o suspeito não foi preso.",
+    "C": "o suspeito foi preso e o inquérito foi arquivado.",
+    "D": "nada se pode concluir sobre a prisão.",
+    "E": "o inquérito foi instaurado depois da prisão."
+   },
+   "gab": "B",
+   "explicacao": "Condicional p→q verdadeira com q falso só é possível se p for falso (modus tollens): o suspeito não foi preso. O contrapositivo é equivalente: ~q → ~p.",
+   "fonte": "Lógica proposicional.",
+   "id": "q029"
+  },
+  {
+   "tema": "Raciocínio Lógico",
+   "topico": "Negação",
+   "enunciado": "A negação lógica da proposição “Todos os investigadores da equipe são pós-graduados” é:",
+   "alts": {
+    "A": "Nenhum investigador da equipe é pós-graduado.",
+    "B": "Existe pelo menos um investigador da equipe que não é pós-graduado.",
+    "C": "Todos os investigadores da equipe não são pós-graduados.",
+    "D": "Alguns investigadores da equipe são pós-graduados.",
+    "E": "Existe pelo menos um investigador da equipe que é pós-graduado."
+   },
+   "gab": "B",
+   "explicacao": "A negação de “todo A é B” é “algum A não é B”. Não confunda com “nenhum A é B”, que é o contrário (e não a negação).",
+   "fonte": "Lógica — quantificadores.",
+   "id": "q030"
+  },
+  {
+   "tema": "Raciocínio Lógico",
+   "topico": "Porcentagem",
+   "enunciado": "Em um órgão, 40% dos servidores são mulheres. Se 25% das mulheres e 50% dos homens possuem curso superior, qual o percentual do total de servidores que possui curso superior?",
+   "alts": {
+    "A": "35%",
+    "B": "37,5%",
+    "C": "40%",
+    "D": "42,5%",
+    "E": "45%"
+   },
+   "gab": "C",
+   "explicacao": "Mulheres com curso superior: 0,40 × 0,25 = 0,10. Homens: 0,60 × 0,50 = 0,30. Total: 0,10 + 0,30 = 0,40 = 40%.",
+   "fonte": "Porcentagem.",
+   "id": "q031"
+  },
+  {
+   "tema": "Informática",
+   "topico": "Segurança — phishing",
+   "enunciado": "Um servidor recebeu um e-mail que simulava ser de seu banco, solicitando a atualização de dados cadastrais por meio de um link, o qual direcionava para página falsa que capturava suas senhas. Essa técnica é conhecida como:",
+   "alts": {
+    "A": "phishing.",
+    "B": "sniffing.",
+    "C": "ransomware.",
+    "D": "backdoor.",
+    "E": "keylogger."
+   },
+   "gab": "A",
+   "explicacao": "Phishing: engenharia social para obter dados pessoais por mensagens e páginas falsas. Ransomware sequestra dados mediante resgate; sniffing intercepta tráfego; backdoor é acesso não autorizado deixado em um sistema.",
+   "fonte": "Segurança da informação.",
+   "id": "q032"
+  },
+  {
+   "tema": "Informática",
+   "topico": "Segurança — princípios",
+   "enunciado": "Os pilares clássicos da segurança da informação são:",
+   "alts": {
+    "A": "confidencialidade, integridade e disponibilidade.",
+    "B": "confidencialidade, integridade e velocidade.",
+    "C": "autenticação, criptografia e backup.",
+    "D": "privacidade, acessibilidade e portabilidade.",
+    "E": "integridade, redundância e escalabilidade."
+   },
+   "gab": "A",
+   "explicacao": "CID (CIA em inglês): confidencialidade, integridade e disponibilidade. Autenticidade e não repúdio costumam ser acrescentados.",
+   "fonte": "Segurança da informação.",
+   "id": "q033"
+  },
+  {
+   "tema": "Arquivologia",
+   "topico": "Lei 8.159/1991",
+   "enunciado": "Nos termos da Lei nº 8.159/1991, que dispõe sobre a política nacional de arquivos públicos e privados, consideram-se arquivos:",
+   "alts": {
+    "A": "apenas os documentos produzidos por órgãos públicos.",
+    "B": "os conjuntos de documentos produzidos e recebidos por órgãos públicos, instituições de caráter público e entidades privadas, em decorrência do exercício de atividades específicas, bem como por pessoa física, qualquer que seja o suporte da informação ou a natureza dos documentos.",
+    "C": "somente documentos em papel.",
+    "D": "apenas documentos históricos com mais de 30 anos.",
+    "E": "apenas as coleções de documentos colecionados por pessoa física."
+   },
+   "gab": "B",
+   "explicacao": "O art. 2º define arquivos como conjuntos de documentos produzidos e recebidos, em decorrência do exercício de atividades específicas, qualquer que seja o suporte. A natureza orgânica é o que os distingue de coleções.",
+   "fonte": "Lei 8.159/1991, art. 2º.",
+   "id": "q034"
+  },
+  {
+   "tema": "Arquivologia",
+   "topico": "Teoria das três idades",
+   "enunciado": "Na teoria das três idades dos arquivos, o arquivo corrente, o intermediário e o permanente se distinguem pelo valor e pela frequência de uso dos documentos. Os documentos que já cumpriram sua finalidade imediata, aguardam o cumprimento de prazos de guarda e são pouco consultados pertencem ao arquivo:",
+   "alts": {
+    "A": "corrente.",
+    "B": "intermediário.",
+    "C": "permanente.",
+    "D": "histórico exclusivamente.",
+    "E": "setorial exclusivamente."
+   },
+   "gab": "B",
+   "explicacao": "Arquivo intermediário: documentos de uso pouco frequente, aguardando eliminação ou recolhimento. Corrente: uso frequente. Permanente: valor secundário (probatório, informativo).",
+   "fonte": "Arquivologia — ciclo vital.",
+   "id": "q035"
+  },
+  {
+   "tema": "Estatística",
+   "topico": "Medidas de posição",
+   "enunciado": "Considere o conjunto de dados: 3, 5, 5, 7, 10. A média aritmética, a mediana e a moda desse conjunto são, respectivamente:",
+   "alts": {
+    "A": "6, 5 e 5.",
+    "B": "6, 7 e 5.",
+    "C": "5, 5 e 6.",
+    "D": "7, 5 e 6.",
+    "E": "6, 5 e 7."
+   },
+   "gab": "A",
+   "explicacao": "Média: (3+5+5+7+10)/5 = 30/5 = 6. Mediana (valor central, dados ordenados): 5. Moda (mais frequente): 5.",
+   "fonte": "Estatística descritiva.",
+   "id": "q036"
+  },
+  {
+   "tema": "Estatística",
+   "topico": "Desvio padrão",
+   "enunciado": "Sobre a relação entre variância e desvio padrão de um conjunto de dados, é correto afirmar que o desvio padrão é:",
+   "alts": {
+    "A": "o quadrado da variância.",
+    "B": "a raiz quadrada da variância.",
+    "C": "o dobro da variância.",
+    "D": "a média dos desvios.",
+    "E": "igual à amplitude dividida por dois."
+   },
+   "gab": "B",
+   "explicacao": "Desvio padrão = √variância. A variância é expressa na unidade ao quadrado; o desvio padrão volta à unidade original dos dados.",
+   "fonte": "Estatística descritiva.",
+   "id": "q037"
+  },
+  {
+   "tema": "Contabilidade Geral",
+   "topico": "Equação patrimonial",
+   "enunciado": "A equação fundamental do patrimônio, na contabilidade, é expressa por:",
+   "alts": {
+    "A": "Ativo = Passivo − Patrimônio Líquido.",
+    "B": "Ativo = Passivo + Patrimônio Líquido.",
+    "C": "Patrimônio Líquido = Ativo + Passivo.",
+    "D": "Passivo = Ativo + Patrimônio Líquido.",
+    "E": "Ativo + Passivo = Patrimônio Líquido."
+   },
+   "gab": "B",
+   "explicacao": "Ativo (bens e direitos) = Passivo (obrigações) + Patrimônio Líquido (capital próprio). O PL é o residual: Ativo − Passivo.",
+   "fonte": "Contabilidade geral.",
+   "id": "q038"
+  },
+  {
+   "tema": "Contabilidade Geral",
+   "topico": "Regime de competência",
+   "enunciado": "Pelo regime de competência, as receitas e despesas são reconhecidas:",
+   "alts": {
+    "A": "no momento do recebimento ou do pagamento em dinheiro.",
+    "B": "no período a que se referem, independentemente do recebimento ou pagamento.",
+    "C": "apenas no encerramento do exercício.",
+    "D": "no momento da assinatura do contrato, em qualquer hipótese.",
+    "E": "somente quando há emissão de nota fiscal."
+   },
+   "gab": "B",
+   "explicacao": "Competência: o fato gerador define o período, não o caixa. Regime de caixa é o de recebimento e pagamento.",
+   "fonte": "Contabilidade geral — princípios.",
+   "id": "q039"
+  },
+  {
+   "tema": "Realidade do Acre",
+   "topico": "Capital do Acre",
+   "enunciado": "A capital do estado do Acre é:",
+   "alts": {
+    "A": "Cruzeiro do Sul.",
+    "B": "Rio Branco.",
+    "C": "Sena Madureira.",
+    "D": "Tarauacá.",
+    "E": "Feijó."
+   },
+   "gab": "B",
+   "explicacao": "A capital é Rio Branco. Cruzeiro do Sul é o segundo maior município e polo da região do Juruá.",
+   "fonte": "Realidade do Acre.",
+   "id": "q040"
+  },
+  {
+   "tema": "Noções de Administração",
+   "topico": "Funções administrativas",
+   "enunciado": "As quatro funções clássicas do processo administrativo são:",
+   "alts": {
+    "A": "planejamento, organização, direção e controle.",
+    "B": "produção, finanças, marketing e pessoal.",
+    "C": "previsão, comando, finanças e vendas.",
+    "D": "estratégia, tática, operação e custo.",
+    "E": "orçamento, contabilidade, tributação e auditoria."
+   },
+   "gab": "A",
+   "explicacao": "Planejar, organizar, dirigir e controlar (PODC). Fayol falava em prever, organizar, comandar, coordenar e controlar.",
+   "fonte": "Teoria geral da administração.",
+   "id": "q041"
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "tema": "Legislação Institucional",
+   "titulo": "Lei 14.735/2023: natureza e chefia",
+   "pontos": [
+    "Polícias civis: instituições permanentes, funções exclusivas e típicas de Estado, essenciais à justiça criminal.",
+    "Dirigidas por delegado em atividade e da classe mais elevada, nomeado pelo governador.",
+    "Integram operacionalmente o Susp (art. 2º).",
+    "Lei orgânica de cada polícia: iniciativa do governador (art. 3º)."
+   ],
+   "qids": [
+    "q001"
+   ]
+  },
+  {
+   "id": "c2",
+   "tema": "Legislação Institucional",
+   "titulo": "Lei 14.735/2023: cargos e ingresso",
+   "pontos": [
+    "Cargos de nível superior: delegado, oficial investigador, perito oficial criminal (se a perícia estiver na estrutura).",
+    "Oficial investigador: graduação em qualquer área reconhecida pelo MEC.",
+    "Delegado: Direito + 3 anos de atividade jurídica ou policial.",
+    "Requisitos gerais (art. 20): brasileiro, 18 anos, quite eleitoral e militar, capacidade física e mental. CNH não é requisito nacional."
+   ],
+   "qids": [
+    "q002",
+    "q003"
+   ]
+  },
+  {
+   "id": "c3",
+   "tema": "Legislação Institucional",
+   "titulo": "Lei 14.735/2023: custódia e sigilo",
+   "pontos": [
+    "Art. 40: vedada custódia de preso e de adolescente infrator em prédios das polícias civis, salvo interesse fundamentado na investigação.",
+    "Art. 34: vedada a divulgação, fora da esfera policial, das técnicas de investigação e dados de cautelares judiciais."
+   ],
+   "qids": [
+    "q004"
+   ]
+  },
+  {
+   "id": "c4",
+   "tema": "Legislação Institucional",
+   "titulo": "LC 129/2004 e LC 496/2025",
+   "pontos": [
+    "Livro I: instituição (arts. 1º a 37). Livro II: Estatuto dos Policiais Civis.",
+    "LC 496/2025: escrivão e agente viram oficial investigador de polícia.",
+    "Carreira com seis categorias: delegado, perito criminal, perito médico-legista, oficial investigador, papiloscopista policial e auxiliar de necropsia."
+   ],
+   "qids": [
+    "q005",
+    "q006"
+   ]
+  },
+  {
+   "id": "c5",
+   "tema": "Direito Constitucional",
+   "titulo": "CF art. 144 — segurança pública",
+   "pontos": [
+    "Órgãos: PF, PRF, PFF, polícias civis, PMs e bombeiros, polícias penais.",
+    "Polícia civil: polícia judiciária e apuração de infrações penais, exceto as militares (§ 4º).",
+    "Dirigida por delegado de carreira."
+   ],
+   "qids": [
+    "q007",
+    "q008"
+   ]
+  },
+  {
+   "id": "c6",
+   "tema": "Direito Constitucional",
+   "titulo": "CF art. 37 — administração pública",
+   "pontos": [
+    "LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade, Eficiência.",
+    "Concurso de provas ou provas e títulos; validade de até 2 anos, prorrogável uma vez.",
+    "Funções de confiança: só servidores efetivos. Cargo em comissão: livre nomeação e exoneração."
+   ],
+   "qids": [
+    "q009",
+    "q010"
+   ]
+  },
+  {
+   "id": "c7",
+   "tema": "Direito Constitucional",
+   "titulo": "Remédios e prisão (art. 5º)",
+   "pontos": [
+    "Habeas corpus: liberdade de locomoção. Habeas data: informações da própria pessoa. Mandado de segurança: direito líquido e certo.",
+    "Prisão: ordem escrita e fundamentada ou flagrante.",
+    "Direito ao silêncio; comunicação imediata ao juiz e à família."
+   ],
+   "qids": [
+    "q011",
+    "q012"
+   ]
+  },
+  {
+   "id": "c8",
+   "tema": "Direito Administrativo",
+   "titulo": "Direito Administrativo: atributos, poderes e acumulação",
+   "pontos": [
+    "Presunção de legitimidade: relativa.",
+    "Poder hierárquico: ordenar, rever e escalonar funções.",
+    "Acumulação: dois cargos de professor; professor + técnico/científico; dois da saúde (profissões regulamentadas)."
+   ],
+   "qids": [
+    "q013",
+    "q014",
+    "q015"
+   ]
+  },
+  {
+   "id": "c9",
+   "tema": "Direito Penal",
+   "titulo": "Direito Penal: legalidade e tempo do crime",
+   "pontos": [
+    "Art. 1º CP: não há crime sem lei anterior que o defina.",
+    "Tempo do crime: teoria da atividade (art. 4º).",
+    "Lugar do crime: teoria da ubiquidade (art. 6º)."
+   ],
+   "qids": [
+    "q016",
+    "q018"
+   ]
+  },
+  {
+   "id": "c10",
+   "tema": "Direito Penal",
+   "titulo": "Legítima defesa e concurso material",
+   "pontos": [
+    "Legítima defesa: agressão injusta, atual ou iminente, meios necessários, uso moderado.",
+    "Concurso material: soma das penas (art. 69)."
+   ],
+   "qids": [
+    "q017",
+    "q019"
+   ]
+  },
+  {
+   "id": "c11",
+   "tema": "Direito Processual Penal",
+   "titulo": "Inquérito policial",
+   "pontos": [
+    "Escrito, inquisitivo, dispensável.",
+    "Preso: 10 dias. Solto: 30 dias (CPP, art. 10); leis especiais têm prazos próprios.",
+    "Autoridade policial não arquiva inquérito."
+   ],
+   "qids": [
+    "q020",
+    "q021"
+   ]
+  },
+  {
+   "id": "c12",
+   "tema": "Legislação Penal Especial",
+   "titulo": "Tortura, abuso de autoridade e identificação criminal",
+   "pontos": [
+    "Tortura (9.455/97): constranger com violência ou grave ameaça causando sofrimento físico ou mental.",
+    "Efeito da condenação: perda do cargo e interdição pelo dobro da pena.",
+    "Abuso de autoridade (13.869/19): finalidade específica; divergência de interpretação não é crime.",
+    "Identificação criminal (12.037/09): o civilmente identificado só é identificado criminalmente nas hipóteses legais."
+   ],
+   "qids": [
+    "q022",
+    "q023",
+    "q024",
+    "q025"
+   ]
+  },
+  {
+   "id": "c13",
+   "tema": "Língua Portuguesa",
+   "titulo": "Português: concordância, crase e pontuação",
+   "pontos": [
+    "Fazer (tempo) e haver (existir) são impessoais.",
+    "Crase = preposição a + artigo a (ou pronomes demonstrativos).",
+    "Não se separa por vírgula orações coordenadas com “e” de mesmo sujeito."
+   ],
+   "qids": [
+    "q026",
+    "q027",
+    "q028"
+   ]
+  },
+  {
+   "id": "c14",
+   "tema": "Raciocínio Lógico",
+   "titulo": "Lógica: condicional, negações e porcentagem",
+   "pontos": [
+    "p→q é falsa só quando p é V e q é F.",
+    "Equivalência: p→q ≡ ~q→~p.",
+    "Negação de “todo A é B”: algum A não é B.",
+    "Porcentagem do total: some as partes ponderadas."
+   ],
+   "qids": [
+    "q029",
+    "q030",
+    "q031"
+   ]
+  },
+  {
+   "id": "c15",
+   "tema": "Informática",
+   "titulo": "Segurança da informação",
+   "pontos": [
+    "CID: confidencialidade, integridade, disponibilidade.",
+    "Phishing: engenharia social com páginas e mensagens falsas.",
+    "Ransomware: sequestro de dados mediante resgate."
+   ],
+   "qids": [
+    "q032",
+    "q033"
+   ]
+  },
+  {
+   "id": "c16",
+   "tema": "Arquivologia",
+   "titulo": "Arquivologia: leis e idades",
+   "pontos": [
+    "Lei 8.159/1991: política nacional de arquivos públicos e privados.",
+    "Corrente (uso frequente), intermediário (aguarda destinação), permanente (valor secundário)."
+   ],
+   "qids": [
+    "q034",
+    "q035"
+   ]
+  },
+  {
+   "id": "c17",
+   "tema": "Estatística",
+   "titulo": "Estatística: média, mediana, moda",
+   "pontos": [
+    "Média: soma/n. Mediana: valor central. Moda: mais frequente.",
+    "Desvio padrão = √variância."
+   ],
+   "qids": [
+    "q036",
+    "q037"
+   ]
+  },
+  {
+   "id": "c18",
+   "tema": "Contabilidade Geral",
+   "titulo": "Contabilidade: patrimônio e competência",
+   "pontos": [
+    "Ativo = Passivo + PL.",
+    "Competência: reconhece pelo fato gerador, não pelo caixa."
+   ],
+   "qids": [
+    "q038",
+    "q039"
+   ]
+  },
+  {
+   "id": "c19",
+   "tema": "Realidade do Acre",
+   "titulo": "Realidade do Acre e Administração",
+   "pontos": [
+    "Capital: Rio Branco; Cruzeiro do Sul é polo do Juruá.",
+    "Funções administrativas: planejar, organizar, dirigir, controlar."
+   ],
+   "qids": [
+    "q040",
+    "q041"
+   ]
+  }
+ ],
+ "redacoes": [
+  {
+   "tema": "O papel da investigação policial no combate à violência no Acre",
+   "comando": "Redija um texto dissertativo, de 20 a 30 linhas, sobre a importância da investigação policial para a segurança pública. Aborde: (1) a função da polícia civil; (2) os desafios regionais; (3) uma proposta de melhoria."
+  },
+  {
+   "tema": "Uso de tecnologia e proteção de dados na atividade policial",
+   "comando": "Redija texto dissertativo-argumentativo, de 20 a 30 linhas, sobre os benefícios e os riscos do uso de câmeras, bancos de dados e inteligência artificial na atividade policial. Apresente proposta de equilíbrio entre eficiência e direitos fundamentais."
+  },
+  {
+   "tema": "Crimes ambientais e a Amazônia: o papel da polícia civil",
+   "comando": "Redija texto dissertativo-argumentativo, de 20 a 30 linhas, sobre o enfrentamento de crimes ambientais na região amazônica, considerando a atuação integrada dos órgãos de segurança."
+  },
+  {
+   "tema": "Violência contra a mulher e o atendimento policial",
+   "comando": "Redija texto dissertativo-argumentativo, de 20 a 30 linhas, sobre o atendimento policial a mulheres em situação de violência, destacando o acolhimento, a celeridade e a prevenção."
+  },
+  {
+   "tema": "Sistema prisional, facções e segurança pública",
+   "comando": "Redija texto dissertativo-argumentativo, de 20 a 30 linhas, sobre o impacto das facções criminosas na segurança pública e proponha ações do Estado para enfrentá-las, respeitando os direitos humanos."
+  },
+  {
+   "tema": "Ética e probidade no serviço público policial",
+   "comando": "Redija texto dissertativo-argumentativo, de 20 a 30 linhas, sobre a importância da ética, da probidade e do controle da atividade policial para a confiança da sociedade."
+  }
+ ]
+}

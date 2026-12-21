@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estudos PC-AC</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0f1420">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<header class="topo">
+  <div class="marca"><b>Estudos PC-AC</b><span id="contagem"></span></div>
+  <nav id="abas">
+    <button data-aba="hoje" class="ativa">Hoje</button>
+    <button data-aba="cronograma">Cronograma</button>
+    <button data-aba="aulas">Aulas</button>
+    <button data-aba="revisao">Revisão</button>
+    <button data-aba="simulado">Simulado</button>
+    <button data-aba="progresso">Progresso</button>
+  </nav>
+  <div class="conta"><span id="syncStatus" title="Sincronização">●</span><button id="btnLogin" class="sec">Entrar com Google</button></div>
+</header>
+
+<main id="app"><p class="vazio">Carregando…</p></main>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-corpo">
+    <div class="modal-topo"><b id="modalTitulo"></b><button id="modalFechar" class="sec">Fechar ✕</button></div>
+    <div id="modalConteudo"></div>
+  </div>
+</div>
+
+<script src="app.js?v=1" defer></script>
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+</body>
+</html>
