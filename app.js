@@ -104,7 +104,7 @@ function montarPlano() {
     const vespera = ymd(addDias(d, 1)) === ymd(exame);
     const fimFase = d >= alvo;
     const simDia = !vespera && (fimFase ? idx % 3 === 1 : idx % (CFG.simuladoACada || 5) === (CFG.simuladoACada || 5) - 1);
-    let orcamento = fimFase ? 0 : Math.max(150, Math.ceil(restante() / diasAteAlvo));
+    let orcamento = fimFase ? 0 : Math.max(150, Math.ceil(restante() / diasAteAlvo * 1.3));
     const dobra = { data: d, tipo: vespera ? 'vespera' : simDia ? 'simulado' : fimFase ? 'revisao' : 'estudo', blocos: [] };
     for (const b of blocos) {
       const blk = { id: b.id, nome: b.nome, ini: b.ini, fim: b.fim, tarefas: [], min: 0 };
