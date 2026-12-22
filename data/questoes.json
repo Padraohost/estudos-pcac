@@ -5,13 +5,13 @@
    "topico": "Lei 14.735/2023 — chefia",
    "enunciado": "A Lei nº 14.735/2023 (Lei Orgânica Nacional das Polícias Civis) estabelece normas gerais aplicáveis a todas as polícias civis do país. Durante a elaboração da lei orgânica de determinado estado, um grupo de servidores discutiu quem pode dirigir a instituição e como se dá a escolha do dirigente.\n\nDe acordo com a referida lei, a polícia civil é dirigida por:",
    "alts": {
-    "A": "delegado de polícia aposentado, escolhido pelo Secretário de Segurança Pública.",
-    "B": "delegado de polícia em atividade e da classe mais elevada, nomeado pelo governador.",
-    "C": "qualquer integrante da carreira policial, eleito pelos pares.",
+    "A": "delegado de polícia em atividade e da classe mais elevada, nomeado pelo governador.",
+    "B": "qualquer integrante da carreira policial, eleito pelos pares.",
+    "C": "delegado de polícia de qualquer classe, nomeado pelo Secretário de Segurança Pública.",
     "D": "oficial investigador de polícia com mais de dez anos de carreira, indicado pelo Ministério Público.",
-    "E": "delegado de polícia de qualquer classe, nomeado pelo Secretário de Segurança Pública."
+    "E": "delegado de polícia aposentado, escolhido pelo Secretário de Segurança Pública."
    },
-   "gab": "B",
+   "gab": "A",
    "explicacao": "A polícia civil é dirigida por delegado de polícia em atividade e da classe mais elevada, nomeado pelo governador. Pegadinha clássica: delegado aposentado, qualquer classe ou nomeação pelo Secretário estão errados.",
    "fonte": "Lei 14.735/2023 (apostila OI, cap. 15.1).",
    "id": "q001"
@@ -21,13 +21,13 @@
    "topico": "Lei 14.735/2023 — ingresso",
    "enunciado": "Em edital de concurso para polícia civil estadual, constou, para o cargo de oficial investigador de polícia, a exigência de diploma de graduação em qualquer área. Um candidato, bacharel em Administração, questionou se poderia se inscrever.\n\nSegundo a Lei nº 14.735/2023, para o cargo de oficial investigador de polícia é exigido:",
    "alts": {
-    "A": "bacharelado em Direito e três anos de atividade jurídica ou policial.",
-    "B": "diploma de ensino médio completo e curso de formação.",
-    "C": "diploma de ensino superior completo, em nível de graduação, em qualquer área, reconhecido pelo MEC.",
+    "A": "diploma de ensino médio completo e curso de formação.",
+    "B": "bacharelado em Direito e três anos de atividade jurídica ou policial.",
+    "C": "pós-graduação em área criminal, reconhecida pelo MEC.",
     "D": "diploma de graduação em Segurança Pública, reconhecido pelo MEC.",
-    "E": "pós-graduação em área criminal, reconhecida pelo MEC."
+    "E": "diploma de ensino superior completo, em nível de graduação, em qualquer área, reconhecido pelo MEC."
    },
-   "gab": "C",
+   "gab": "E",
    "explicacao": "Para oficial investigador exige-se graduação em qualquer área reconhecida pelo MEC. A exigência de bacharelado em Direito e 3 anos de atividade jurídica ou policial é do delegado.",
    "fonte": "Lei 14.735/2023, art. 20, § 1º.",
    "id": "q002"
@@ -53,13 +53,13 @@
    "topico": "Lei 14.735/2023 — custódia",
    "enunciado": "Após a lavratura de um auto de prisão em flagrante em delegacia da polícia civil, o preso permaneceu por dois dias nas dependências da unidade, sem qualquer fundamentação por parte da autoridade.\n\nA conduta está em desacordo com a Lei nº 14.735/2023, que:",
    "alts": {
-    "A": "autoriza a custódia provisória em prédios das polícias civis sempre que não houver vaga no sistema prisional.",
-    "B": "veda a custódia de preso e de adolescente infrator, ainda que provisória, em prédios das polícias civis, salvo interesse fundamentado na investigação.",
-    "C": "veda a custódia de presos apenas quando maiores de 70 anos.",
-    "D": "permite a custódia por até trinta dias, independentemente de motivação.",
-    "E": "veda a custódia apenas de adolescentes infratores, sendo livre a de adultos."
+    "A": "veda a custódia de presos apenas quando maiores de 70 anos.",
+    "B": "autoriza a custódia provisória em prédios das polícias civis sempre que não houver vaga no sistema prisional.",
+    "C": "veda a custódia apenas de adolescentes infratores, sendo livre a de adultos.",
+    "D": "veda a custódia de preso e de adolescente infrator, ainda que provisória, em prédios das polícias civis, salvo interesse fundamentado na investigação.",
+    "E": "permite a custódia por até trinta dias, independentemente de motivação."
    },
-   "gab": "B",
+   "gab": "D",
    "explicacao": "O art. 40 veda a custódia, ainda que provisória, em prédios das polícias civis, salvo interesse fundamentado na investigação. A delegacia não é carceragem.",
    "fonte": "Lei 14.735/2023, art. 40.",
    "id": "q004"
@@ -69,13 +69,13 @@
    "topico": "LC 496/2025 — carreira",
    "enunciado": "Em 2025, a Lei Complementar estadual nº 496 alterou a organização da carreira da Polícia Civil do Acre.\n\nSobre essa alteração, é correto afirmar que:",
    "alts": {
-    "A": "extinguiu o cargo de papiloscopista policial.",
-    "B": "unificou os cargos de escrivão de polícia e de agente de polícia sob a denominação de oficial investigador de polícia.",
-    "C": "criou o cargo de delegado-geral adjunto.",
-    "D": "transferiu a perícia criminal para a Secretaria de Segurança.",
-    "E": "revogou integralmente a LC 129/2004."
+    "A": "unificou os cargos de escrivão de polícia e de agente de polícia sob a denominação de oficial investigador de polícia.",
+    "B": "extinguiu o cargo de papiloscopista policial.",
+    "C": "transferiu a perícia criminal para a Secretaria de Segurança.",
+    "D": "revogou integralmente a LC 129/2004.",
+    "E": "criou o cargo de delegado-geral adjunto."
    },
-   "gab": "B",
+   "gab": "A",
    "explicacao": "A LC 496/2025 unificou escrivão e agente sob o nome oficial investigador de polícia, mantendo direitos, deveres e regime disciplinar da LC 129/2004. A carreira passou a ter seis categorias, entre elas o papiloscopista policial.",
    "fonte": "Apostila OI, cap. 15.2 (LC 129/2004 com alterações da LC 496/2025).",
    "id": "q005"
@@ -85,13 +85,13 @@
    "topico": "LC 129/2004 — estrutura",
    "enunciado": "A Lei Orgânica da Polícia Civil do Acre (LC nº 129/2004) divide-se em duas grandes partes.\n\nCorresponde à segunda parte, o Livro II:",
    "alts": {
-    "A": "à organização e ao funcionamento da instituição, com seus órgãos superiores e de execução.",
+    "A": "à estrutura das delegacias e dos núcleos regionais.",
     "B": "às funções institucionais básicas da Polícia Civil.",
-    "C": "ao Estatuto dos Policiais Civis, com carreira, cargos, ingresso, direitos, deveres e regime disciplinar.",
-    "D": "à estrutura das delegacias e dos núcleos regionais.",
-    "E": "aos símbolos da instituição e ao Conselho Superior."
+    "C": "à organização e ao funcionamento da instituição, com seus órgãos superiores e de execução.",
+    "D": "aos símbolos da instituição e ao Conselho Superior.",
+    "E": "ao Estatuto dos Policiais Civis, com carreira, cargos, ingresso, direitos, deveres e regime disciplinar."
    },
-   "gab": "C",
+   "gab": "E",
    "explicacao": "O Livro I trata da instituição (funções básicas e organização); o Livro II é o Estatuto dos Policiais Civis.",
    "fonte": "Apostila OI, cap. 15.2.",
    "id": "q006"
@@ -117,13 +117,13 @@
    "topico": "Art. 144, § 4º",
    "enunciado": "Um policial civil foi questionado, durante palestra, sobre quem exerce as funções de polícia judiciária e a apuração de infrações penais nos estados.\n\nSegundo o art. 144, § 4º, da CF, às polícias civis, dirigidas por delegados de polícia de carreira, incumbem:",
    "alts": {
-    "A": "as funções de polícia judiciária e a apuração de infrações penais, exceto as militares, ressalvada a competência da União.",
-    "B": "o policiamento ostensivo e a preservação da ordem pública.",
-    "C": "a execução de atividades de defesa civil.",
+    "A": "o policiamento ostensivo e a preservação da ordem pública.",
+    "B": "as funções de polícia judiciária e a apuração de infrações penais, exceto as militares, ressalvada a competência da União.",
+    "C": "a apuração das infrações penais militares.",
     "D": "o patrulhamento ostensivo das rodovias estaduais.",
-    "E": "a apuração das infrações penais militares."
+    "E": "a execução de atividades de defesa civil."
    },
-   "gab": "A",
+   "gab": "B",
    "explicacao": "Polícia civil: polícia judiciária e apuração de infrações penais, exceto as militares, ressalvada a competência da União. Policiamento ostensivo é da PM.",
    "fonte": "CF, art. 144, § 4º.",
    "id": "q008"
@@ -133,13 +133,13 @@
    "topico": "Art. 37 — princípios",
    "enunciado": "A Administração Pública direta e indireta de qualquer dos Poderes da União, dos estados, do Distrito Federal e dos municípios obedecerá a princípios expressos no caput do art. 37 da Constituição Federal.\n\nSão princípios expressos no caput do art. 37:",
    "alts": {
-    "A": "legalidade, impessoalidade, moralidade, publicidade e eficiência.",
-    "B": "legalidade, razoabilidade, moralidade, publicidade e eficiência.",
-    "C": "legalidade, supremacia do interesse público, moralidade, publicidade e eficiência.",
-    "D": "legalidade, impessoalidade, motivação, publicidade e eficiência.",
-    "E": "legalidade, finalidade, moralidade, publicidade e economicidade."
+    "A": "legalidade, impessoalidade, motivação, publicidade e eficiência.",
+    "B": "legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+    "C": "legalidade, finalidade, moralidade, publicidade e economicidade.",
+    "D": "legalidade, supremacia do interesse público, moralidade, publicidade e eficiência.",
+    "E": "legalidade, razoabilidade, moralidade, publicidade e eficiência."
    },
-   "gab": "A",
+   "gab": "B",
    "explicacao": "Memorize LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade, Eficiência. Razoabilidade, motivação e supremacia do interesse público são princípios implícitos ou legais.",
    "fonte": "CF, art. 37, caput.",
    "id": "q009"
@@ -149,13 +149,13 @@
    "topico": "Art. 37 — acesso a cargos",
    "enunciado": "Sobre o acesso a cargos, empregos e funções públicas, previsto no art. 37 da Constituição Federal, assinale a alternativa correta.",
    "alts": {
-    "A": "Os cargos, empregos e funções públicas são acessíveis apenas aos brasileiros natos.",
-    "B": "A investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, ressalvadas as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração.",
-    "C": "O prazo de validade do concurso público é de até cinco anos, não admitindo prorrogação.",
-    "D": "As funções de confiança são exercidas por qualquer pessoa, independentemente de vínculo efetivo.",
-    "E": "Os cargos em comissão destinam-se a funções de execução, não de direção, chefia e assessoramento."
+    "A": "O prazo de validade do concurso público é de até cinco anos, não admitindo prorrogação.",
+    "B": "Os cargos, empregos e funções públicas são acessíveis apenas aos brasileiros natos.",
+    "C": "A investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, ressalvadas as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração.",
+    "D": "Os cargos em comissão destinam-se a funções de execução, não de direção, chefia e assessoramento.",
+    "E": "As funções de confiança são exercidas por qualquer pessoa, independentemente de vínculo efetivo."
    },
-   "gab": "B",
+   "gab": "C",
    "explicacao": "Art. 37, II: concurso de provas ou provas e títulos, ressalvadas as nomeações para cargo em comissão. A validade é de até 2 anos, prorrogável uma vez por igual período (III). As funções de confiança são exclusivas de servidores efetivos (V).",
    "fonte": "CF, art. 37, I, II, III e V.",
    "id": "q010"
@@ -167,11 +167,11 @@
    "alts": {
     "A": "mandado de segurança coletivo.",
     "B": "habeas corpus.",
-    "C": "habeas data.",
-    "D": "ação popular.",
-    "E": "mandado de injunção."
+    "C": "mandado de injunção.",
+    "D": "habeas data.",
+    "E": "ação popular."
    },
-   "gab": "C",
+   "gab": "D",
    "explicacao": "Habeas data (art. 5º, LXXII): conhecimento ou retificação de informações da própria pessoa constantes de registros de entidades governamentais ou de caráter público. Habeas corpus protege a liberdade de locomoção.",
    "fonte": "CF, art. 5º, LXXII.",
    "id": "q011"
@@ -181,13 +181,13 @@
    "topico": "Art. 5º — prisão",
    "enunciado": "Em uma abordagem policial, um suspeito foi preso em flagrante delito. A respeito das garantias constitucionais do preso, é correto afirmar que:",
    "alts": {
-    "A": "a prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada.",
-    "B": "o preso não tem direito de permanecer calado, devendo colaborar com a investigação.",
-    "C": "ninguém será preso senão por ordem escrita e fundamentada de autoridade judiciária competente, sem nenhuma exceção.",
-    "D": "o preso será informado de seus direitos, mas a assistência da família é facultativa e desnecessária.",
+    "A": "o preso não tem direito de permanecer calado, devendo colaborar com a investigação.",
+    "B": "ninguém será preso senão por ordem escrita e fundamentada de autoridade judiciária competente, sem nenhuma exceção.",
+    "C": "o preso será informado de seus direitos, mas a assistência da família é facultativa e desnecessária.",
+    "D": "a prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada.",
     "E": "a identificação do responsável pela prisão é dispensada em caso de flagrante."
    },
-   "gab": "A",
+   "gab": "D",
    "explicacao": "Art. 5º, LXII: a prisão e o local serão comunicados imediatamente ao juiz e à família. O preso tem direito ao silêncio (LXIII). A ordem escrita tem exceção: flagrante delito e transgressão militar ou crime propriamente militar (LXI). O preso tem direito à identificação dos responsáveis pela prisão (LXIV).",
    "fonte": "CF, art. 5º, LXI a LXIV.",
    "id": "q012"
@@ -197,13 +197,13 @@
    "topico": "Atributos do ato",
    "enunciado": "Determinado servidor público praticou ato administrativo que produziu efeitos imediatos. Considere os atributos do ato administrativo.\n\nA presunção de legitimidade, que faz o ato valer até prova em contrário, é atributo que:",
    "alts": {
-    "A": "impede que o ato seja questionado judicialmente.",
-    "B": "é absoluta, não admitindo prova em contrário.",
-    "C": "é relativa (juris tantum), admitindo prova em contrário por quem o contesta.",
+    "A": "só existe nos atos praticados pelo chefe do Poder Executivo.",
+    "B": "impede que o ato seja questionado judicialmente.",
+    "C": "é absoluta, não admitindo prova em contrário.",
     "D": "só existe nos atos vinculados.",
-    "E": "só existe nos atos praticados pelo chefe do Poder Executivo."
+    "E": "é relativa (juris tantum), admitindo prova em contrário por quem o contesta."
    },
-   "gab": "C",
+   "gab": "E",
    "explicacao": "A presunção de legitimidade é relativa: vale até prova em contrário, e o ônus de provar a ilegalidade é de quem contesta.",
    "fonte": "Doutrina — atributos do ato administrativo.",
    "id": "q013"
@@ -213,13 +213,13 @@
    "topico": "Poderes administrativos",
    "enunciado": "O poder administrativo que permite à Administração distribuir e escalonar funções de seus órgãos, ordenar e rever a atuação de seus agentes, estabelecendo relação de subordinação, é o poder:",
    "alts": {
-    "A": "de polícia.",
-    "B": "regulamentar.",
-    "C": "hierárquico.",
+    "A": "discricionário.",
+    "B": "de polícia.",
+    "C": "regulamentar.",
     "D": "disciplinar.",
-    "E": "discricionário."
+    "E": "hierárquico."
    },
-   "gab": "C",
+   "gab": "E",
    "explicacao": "Poder hierárquico: organizar, ordenar, coordenar, controlar e corrigir a atividade dos agentes. O poder disciplinar apura infrações e aplica sanções a quem está sujeito à disciplina do órgão.",
    "fonte": "Doutrina — poderes administrativos.",
    "id": "q014"
@@ -229,13 +229,13 @@
    "topico": "Acumulação de cargos",
    "enunciado": "A Constituição Federal veda a acumulação remunerada de cargos públicos, ressalvados, quando houver compatibilidade de horários, os casos taxativamente previstos. Assinale a alternativa que apresenta casos de acumulação permitida.",
    "alts": {
-    "A": "três cargos de professor.",
-    "B": "um cargo de professor com outro técnico ou científico, dois cargos de professor, ou dois cargos ou empregos privativos de profissionais de saúde com profissões regulamentadas.",
-    "C": "dois cargos de natureza policial.",
-    "D": "um cargo de delegado com um de juiz.",
-    "E": "qualquer combinação de dois cargos, desde que haja compatibilidade de horários."
+    "A": "qualquer combinação de dois cargos, desde que haja compatibilidade de horários.",
+    "B": "três cargos de professor.",
+    "C": "um cargo de delegado com um de juiz.",
+    "D": "dois cargos de natureza policial.",
+    "E": "um cargo de professor com outro técnico ou científico, dois cargos de professor, ou dois cargos ou empregos privativos de profissionais de saúde com profissões regulamentadas."
    },
-   "gab": "B",
+   "gab": "E",
    "explicacao": "Art. 37, XVI: as exceções são (a) dois cargos de professor; (b) um de professor com outro técnico ou científico; (c) dois cargos ou empregos privativos de profissionais de saúde com profissões regulamentadas.",
    "fonte": "CF, art. 37, XVI.",
    "id": "q015"
@@ -245,11 +245,11 @@
    "topico": "Princípio da legalidade",
    "enunciado": "O art. 1º do Código Penal dispõe: “Não há crime sem lei anterior que o defina. Não há pena sem prévia cominação legal.”\n\nO dispositivo consagra o princípio:",
    "alts": {
-    "A": "da insignificância.",
+    "A": "da lesividade.",
     "B": "da legalidade ou da reserva legal.",
-    "C": "da lesividade.",
+    "C": "da culpabilidade.",
     "D": "da proporcionalidade.",
-    "E": "da culpabilidade."
+    "E": "da insignificância."
    },
    "gab": "B",
    "explicacao": "Nullum crimen, nulla poena sine lege: princípio da legalidade (reserva legal). Também está no art. 5º, XXXIX, da CF.",
@@ -261,13 +261,13 @@
    "topico": "Legítima defesa",
    "enunciado": "Para que se configure a legítima defesa, nos termos do art. 25 do Código Penal, é necessário que o agente, usando moderadamente dos meios necessários, repila injusta agressão, atual ou iminente, a direito seu ou de outrem.\n\nNão configura requisito da legítima defesa:",
    "alts": {
-    "A": "agressão injusta.",
-    "B": "agressão atual ou iminente.",
-    "C": "uso moderado dos meios necessários.",
-    "D": "agressão futura e incerta.",
-    "E": "proteção de direito próprio ou de terceiro."
+    "A": "agressão futura e incerta.",
+    "B": "uso moderado dos meios necessários.",
+    "C": "agressão injusta.",
+    "D": "proteção de direito próprio ou de terceiro.",
+    "E": "agressão atual ou iminente."
    },
-   "gab": "D",
+   "gab": "A",
    "explicacao": "A agressão deve ser atual ou iminente. Agressão futura e incerta não autoriza legítima defesa.",
    "fonte": "CP, art. 25.",
    "id": "q017"
@@ -277,13 +277,13 @@
    "topico": "Tempo do crime",
    "enunciado": "Um agente efetuou disparos em 10/03, e a vítima morreu em 20/03. Segundo a teoria adotada pelo Código Penal quanto ao tempo do crime (art. 4º), considera-se praticado o crime no momento:",
    "alts": {
-    "A": "do resultado, ou seja, 20/03.",
-    "B": "da ação ou omissão, ainda que outro seja o momento do resultado, ou seja, 10/03.",
-    "C": "da média entre a ação e o resultado.",
-    "D": "da data em que a autoridade tomou conhecimento.",
-    "E": "da data da denúncia."
+    "A": "da ação ou omissão, ainda que outro seja o momento do resultado, ou seja, 10/03.",
+    "B": "da data em que a autoridade tomou conhecimento.",
+    "C": "da data da denúncia.",
+    "D": "do resultado, ou seja, 20/03.",
+    "E": "da média entre a ação e o resultado."
    },
-   "gab": "B",
+   "gab": "A",
    "explicacao": "O CP adota a teoria da atividade (art. 4º): considera-se praticado o crime no momento da ação ou omissão, ainda que outro seja o do resultado. Para o lugar do crime (art. 6º), adota-se a teoria da ubiquidade.",
    "fonte": "CP, art. 4º.",
    "id": "q018"
@@ -309,10 +309,10 @@
    "topico": "Inquérito policial",
    "enunciado": "O inquérito policial é procedimento administrativo destinado à apuração de infração penal e de sua autoria. A respeito de suas características, é correto afirmar que o inquérito policial:",
    "alts": {
-    "A": "é peça indispensável ao oferecimento da denúncia.",
-    "B": "é regido pelo contraditório e pela ampla defesa plenos.",
+    "A": "é regido pelo contraditório e pela ampla defesa plenos.",
+    "B": "pode ser arquivado pela autoridade policial.",
     "C": "é procedimento escrito, de caráter inquisitivo e dispensável.",
-    "D": "pode ser arquivado pela autoridade policial.",
+    "D": "é peça indispensável ao oferecimento da denúncia.",
     "E": "é presidido pelo Ministério Público."
    },
    "gab": "C",
@@ -325,13 +325,13 @@
    "topico": "Prazo do inquérito",
    "enunciado": "Segundo o Código de Processo Penal, estando o indiciado preso, o inquérito policial deverá terminar no prazo de:",
    "alts": {
-    "A": "5 dias.",
-    "B": "10 dias, contados do dia em que se executar a ordem de prisão.",
-    "C": "30 dias.",
+    "A": "10 dias, contados do dia em que se executar a ordem de prisão.",
+    "B": "60 dias.",
+    "C": "5 dias.",
     "D": "15 dias, prorrogáveis por mais 15.",
-    "E": "60 dias."
+    "E": "30 dias."
    },
-   "gab": "B",
+   "gab": "A",
    "explicacao": "CPP, art. 10: preso, 10 dias contados do dia da execução da ordem de prisão; solto, 30 dias, prorrogáveis. Leis especiais têm prazos próprios (confira o texto vigente antes de cobrar este tema em simulados mais avançados).",
    "fonte": "CPP, art. 10.",
    "id": "q021"
@@ -405,13 +405,13 @@
    "topico": "Concordância verbal",
    "enunciado": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão.",
    "alts": {
-    "A": "Fazem dois anos que o investigador assumiu o caso.",
+    "A": "Faz dois anos que o investigador assumiu o caso.",
     "B": "Houveram muitas ocorrências na madrugada.",
     "C": "Devem haver novas provas no processo.",
-    "D": "Faz dois anos que o investigador assumiu o caso.",
-    "E": "Existe muitas evidências contra o suspeito."
+    "D": "Existe muitas evidências contra o suspeito.",
+    "E": "Fazem dois anos que o investigador assumiu o caso."
    },
-   "gab": "D",
+   "gab": "A",
    "explicacao": "Verbos que indicam tempo decorrido (fazer) e o verbo haver no sentido de existir são impessoais: ficam na 3ª pessoa do singular (e o auxiliar de haver também: “Deve haver”). O verbo existir concorda com o sujeito: Existem muitas evidências.",
    "fonte": "Gramática normativa.",
    "id": "q026"
@@ -423,11 +423,11 @@
    "alts": {
     "A": "O delegado referiu-se a Maria.",
     "B": "Vou a pé até a delegacia.",
-    "C": "O oficial entregou o relatório à chefia.",
-    "D": "Ele começou a falar.",
-    "E": "Fiz referência a todas as testemunhas."
+    "C": "Ele começou a falar.",
+    "D": "Fiz referência a todas as testemunhas.",
+    "E": "O oficial entregou o relatório à chefia."
    },
-   "gab": "C",
+   "gab": "E",
    "explicacao": "Entregou (a) + a chefia: preposição + artigo = à chefia. Em A, nome próprio sem artigo dispensa crase; em B, “a pé” é locução; em D, “a” antes de verbo; em E, antes de “todas” não há artigo.",
    "fonte": "Gramática normativa — crase.",
    "id": "q027"
@@ -437,11 +437,11 @@
    "topico": "Pontuação",
    "enunciado": "Em qual alternativa a vírgula está empregada de forma INCORRETA, segundo a norma-padrão?",
    "alts": {
-    "A": "O inquérito, que foi instaurado ontem, será concluído em breve.",
+    "A": "Quando o delegado chegou, a perícia já havia começado.",
     "B": "Os policiais chegaram ao local, e isolaram a área.",
-    "C": "Quando o delegado chegou, a perícia já havia começado.",
-    "D": "A testemunha, segundo o relato, viu o suspeito fugir.",
-    "E": "Maria, venha até aqui."
+    "C": "O inquérito, que foi instaurado ontem, será concluído em breve.",
+    "D": "Maria, venha até aqui.",
+    "E": "A testemunha, segundo o relato, viu o suspeito fugir."
    },
    "gab": "B",
    "explicacao": "Em B, não se separa por vírgula orações coordenadas aditivas com o mesmo sujeito introduzidas por “e” (os policiais chegaram e isolaram). As demais usam a vírgula corretamente (adjetiva explicativa, adverbial anteposta, intercalação, vocativo).",
@@ -454,12 +454,12 @@
    "enunciado": "Considere a proposição composta: “Se o suspeito foi preso, então o inquérito foi instaurado.” Sabendo que essa proposição é verdadeira e que o inquérito NÃO foi instaurado, conclui-se que:",
    "alts": {
     "A": "o suspeito foi preso.",
-    "B": "o suspeito não foi preso.",
-    "C": "o suspeito foi preso e o inquérito foi arquivado.",
-    "D": "nada se pode concluir sobre a prisão.",
-    "E": "o inquérito foi instaurado depois da prisão."
+    "B": "o suspeito foi preso e o inquérito foi arquivado.",
+    "C": "o inquérito foi instaurado depois da prisão.",
+    "D": "o suspeito não foi preso.",
+    "E": "nada se pode concluir sobre a prisão."
    },
-   "gab": "B",
+   "gab": "D",
    "explicacao": "Condicional p→q verdadeira com q falso só é possível se p for falso (modus tollens): o suspeito não foi preso. O contrapositivo é equivalente: ~q → ~p.",
    "fonte": "Lógica proposicional.",
    "id": "q029"
@@ -469,13 +469,13 @@
    "topico": "Negação",
    "enunciado": "A negação lógica da proposição “Todos os investigadores da equipe são pós-graduados” é:",
    "alts": {
-    "A": "Nenhum investigador da equipe é pós-graduado.",
-    "B": "Existe pelo menos um investigador da equipe que não é pós-graduado.",
-    "C": "Todos os investigadores da equipe não são pós-graduados.",
-    "D": "Alguns investigadores da equipe são pós-graduados.",
-    "E": "Existe pelo menos um investigador da equipe que é pós-graduado."
+    "A": "Alguns investigadores da equipe são pós-graduados.",
+    "B": "Todos os investigadores da equipe não são pós-graduados.",
+    "C": "Existe pelo menos um investigador da equipe que é pós-graduado.",
+    "D": "Nenhum investigador da equipe é pós-graduado.",
+    "E": "Existe pelo menos um investigador da equipe que não é pós-graduado."
    },
-   "gab": "B",
+   "gab": "E",
    "explicacao": "A negação de “todo A é B” é “algum A não é B”. Não confunda com “nenhum A é B”, que é o contrário (e não a negação).",
    "fonte": "Lógica — quantificadores.",
    "id": "q030"
@@ -485,13 +485,13 @@
    "topico": "Porcentagem",
    "enunciado": "Em um órgão, 40% dos servidores são mulheres. Se 25% das mulheres e 50% dos homens possuem curso superior, qual o percentual do total de servidores que possui curso superior?",
    "alts": {
-    "A": "35%",
-    "B": "37,5%",
-    "C": "40%",
-    "D": "42,5%",
+    "A": "40%",
+    "B": "42,5%",
+    "C": "35%",
+    "D": "37,5%",
     "E": "45%"
    },
-   "gab": "C",
+   "gab": "A",
    "explicacao": "Mulheres com curso superior: 0,40 × 0,25 = 0,10. Homens: 0,60 × 0,50 = 0,30. Total: 0,10 + 0,30 = 0,40 = 40%.",
    "fonte": "Porcentagem.",
    "id": "q031"
@@ -501,13 +501,13 @@
    "topico": "Segurança — phishing",
    "enunciado": "Um servidor recebeu um e-mail que simulava ser de seu banco, solicitando a atualização de dados cadastrais por meio de um link, o qual direcionava para página falsa que capturava suas senhas. Essa técnica é conhecida como:",
    "alts": {
-    "A": "phishing.",
-    "B": "sniffing.",
-    "C": "ransomware.",
-    "D": "backdoor.",
-    "E": "keylogger."
+    "A": "ransomware.",
+    "B": "keylogger.",
+    "C": "backdoor.",
+    "D": "phishing.",
+    "E": "sniffing."
    },
-   "gab": "A",
+   "gab": "D",
    "explicacao": "Phishing: engenharia social para obter dados pessoais por mensagens e páginas falsas. Ransomware sequestra dados mediante resgate; sniffing intercepta tráfego; backdoor é acesso não autorizado deixado em um sistema.",
    "fonte": "Segurança da informação.",
    "id": "q032"
@@ -517,13 +517,13 @@
    "topico": "Segurança — princípios",
    "enunciado": "Os pilares clássicos da segurança da informação são:",
    "alts": {
-    "A": "confidencialidade, integridade e disponibilidade.",
+    "A": "autenticação, criptografia e backup.",
     "B": "confidencialidade, integridade e velocidade.",
-    "C": "autenticação, criptografia e backup.",
-    "D": "privacidade, acessibilidade e portabilidade.",
-    "E": "integridade, redundância e escalabilidade."
+    "C": "confidencialidade, integridade e disponibilidade.",
+    "D": "integridade, redundância e escalabilidade.",
+    "E": "privacidade, acessibilidade e portabilidade."
    },
-   "gab": "A",
+   "gab": "C",
    "explicacao": "CID (CIA em inglês): confidencialidade, integridade e disponibilidade. Autenticidade e não repúdio costumam ser acrescentados.",
    "fonte": "Segurança da informação.",
    "id": "q033"
@@ -550,12 +550,12 @@
    "enunciado": "Na teoria das três idades dos arquivos, o arquivo corrente, o intermediário e o permanente se distinguem pelo valor e pela frequência de uso dos documentos. Os documentos que já cumpriram sua finalidade imediata, aguardam o cumprimento de prazos de guarda e são pouco consultados pertencem ao arquivo:",
    "alts": {
     "A": "corrente.",
-    "B": "intermediário.",
-    "C": "permanente.",
-    "D": "histórico exclusivamente.",
-    "E": "setorial exclusivamente."
+    "B": "permanente.",
+    "C": "setorial exclusivamente.",
+    "D": "intermediário.",
+    "E": "histórico exclusivamente."
    },
-   "gab": "B",
+   "gab": "D",
    "explicacao": "Arquivo intermediário: documentos de uso pouco frequente, aguardando eliminação ou recolhimento. Corrente: uso frequente. Permanente: valor secundário (probatório, informativo).",
    "fonte": "Arquivologia — ciclo vital.",
    "id": "q035"
@@ -565,13 +565,13 @@
    "topico": "Medidas de posição",
    "enunciado": "Considere o conjunto de dados: 3, 5, 5, 7, 10. A média aritmética, a mediana e a moda desse conjunto são, respectivamente:",
    "alts": {
-    "A": "6, 5 e 5.",
+    "A": "7, 5 e 6.",
     "B": "6, 7 e 5.",
-    "C": "5, 5 e 6.",
-    "D": "7, 5 e 6.",
-    "E": "6, 5 e 7."
+    "C": "6, 5 e 5.",
+    "D": "6, 5 e 7.",
+    "E": "5, 5 e 6."
    },
-   "gab": "A",
+   "gab": "C",
    "explicacao": "Média: (3+5+5+7+10)/5 = 30/5 = 6. Mediana (valor central, dados ordenados): 5. Moda (mais frequente): 5.",
    "fonte": "Estatística descritiva.",
    "id": "q036"
@@ -581,13 +581,13 @@
    "topico": "Desvio padrão",
    "enunciado": "Sobre a relação entre variância e desvio padrão de um conjunto de dados, é correto afirmar que o desvio padrão é:",
    "alts": {
-    "A": "o quadrado da variância.",
-    "B": "a raiz quadrada da variância.",
+    "A": "a raiz quadrada da variância.",
+    "B": "a média dos desvios.",
     "C": "o dobro da variância.",
-    "D": "a média dos desvios.",
+    "D": "o quadrado da variância.",
     "E": "igual à amplitude dividida por dois."
    },
-   "gab": "B",
+   "gab": "A",
    "explicacao": "Desvio padrão = √variância. A variância é expressa na unidade ao quadrado; o desvio padrão volta à unidade original dos dados.",
    "fonte": "Estatística descritiva.",
    "id": "q037"
@@ -598,12 +598,12 @@
    "enunciado": "A equação fundamental do patrimônio, na contabilidade, é expressa por:",
    "alts": {
     "A": "Ativo = Passivo − Patrimônio Líquido.",
-    "B": "Ativo = Passivo + Patrimônio Líquido.",
+    "B": "Ativo + Passivo = Patrimônio Líquido.",
     "C": "Patrimônio Líquido = Ativo + Passivo.",
-    "D": "Passivo = Ativo + Patrimônio Líquido.",
-    "E": "Ativo + Passivo = Patrimônio Líquido."
+    "D": "Ativo = Passivo + Patrimônio Líquido.",
+    "E": "Passivo = Ativo + Patrimônio Líquido."
    },
-   "gab": "B",
+   "gab": "D",
    "explicacao": "Ativo (bens e direitos) = Passivo (obrigações) + Patrimônio Líquido (capital próprio). O PL é o residual: Ativo − Passivo.",
    "fonte": "Contabilidade geral.",
    "id": "q038"
@@ -630,12 +630,12 @@
    "enunciado": "A capital do estado do Acre é:",
    "alts": {
     "A": "Cruzeiro do Sul.",
-    "B": "Rio Branco.",
-    "C": "Sena Madureira.",
-    "D": "Tarauacá.",
-    "E": "Feijó."
+    "B": "Sena Madureira.",
+    "C": "Tarauacá.",
+    "D": "Feijó.",
+    "E": "Rio Branco."
    },
-   "gab": "B",
+   "gab": "E",
    "explicacao": "A capital é Rio Branco. Cruzeiro do Sul é o segundo maior município e polo da região do Juruá.",
    "fonte": "Realidade do Acre.",
    "id": "q040"
@@ -645,16 +645,416 @@
    "topico": "Funções administrativas",
    "enunciado": "As quatro funções clássicas do processo administrativo são:",
    "alts": {
-    "A": "planejamento, organização, direção e controle.",
-    "B": "produção, finanças, marketing e pessoal.",
-    "C": "previsão, comando, finanças e vendas.",
-    "D": "estratégia, tática, operação e custo.",
-    "E": "orçamento, contabilidade, tributação e auditoria."
+    "A": "estratégia, tática, operação e custo.",
+    "B": "planejamento, organização, direção e controle.",
+    "C": "orçamento, contabilidade, tributação e auditoria.",
+    "D": "previsão, comando, finanças e vendas.",
+    "E": "produção, finanças, marketing e pessoal."
    },
-   "gab": "A",
+   "gab": "B",
    "explicacao": "Planejar, organizar, dirigir e controlar (PODC). Fayol falava em prever, organizar, comandar, coordenar e controlar.",
    "fonte": "Teoria geral da administração.",
    "id": "q041"
+  },
+  {
+   "tema": "Noções de Identificação",
+   "topico": "Datiloscopia — princípios",
+   "enunciado": "Ao explicar a um grupo de estagiários por que a impressão digital é método seguro de identificação, um papiloscopista citou propriedades das cristas papilares: elas surgem na vida intrauterina e permanecem até a decomposição do cadáver; não se modificam com o crescimento; e não existem duas pessoas com o mesmo desenho.\n\nAs propriedades citadas correspondem, respectivamente, aos princípios da:",
+   "alts": {
+    "A": "variabilidade, imutabilidade e perenidade.",
+    "B": "imutabilidade, variabilidade e perenidade.",
+    "C": "perenidade, imutabilidade e variabilidade.",
+    "D": "classificabilidade, perenidade e imutabilidade.",
+    "E": "perenidade, variabilidade e imutabilidade."
+   },
+   "gab": "C",
+   "explicacao": "Perenidade: duram da vida fetal até a putrefação. Imutabilidade: o desenho não muda com a idade. Variabilidade (ou diversidade): não há dois desenhos iguais. Classificabilidade é a propriedade que permite organizar os desenhos em tipos.",
+   "fonte": "Apostila Papiloscopista, cap. 4 (datiloscopia).",
+   "id": "q042"
+  },
+  {
+   "tema": "Noções de Identificação",
+   "topico": "Sistema de Vucetich — tipos fundamentais",
+   "enunciado": "No sistema datiloscópico de Vucetich, os desenhos digitais são agrupados em quatro tipos fundamentais, conforme a presença e a posição do delta.\n\nÉ correto afirmar que o tipo fundamental:",
+   "alts": {
+    "A": "presilha externa não possui delta.",
+    "B": "arco possui dois deltas.",
+    "C": "arco não possui delta.",
+    "D": "verticilo possui um único delta.",
+    "E": "presilha interna possui delta à esquerda do observador."
+   },
+   "gab": "C",
+   "explicacao": "Arco: sem delta. Presilha interna: delta à direita do observador. Presilha externa: delta à esquerda. Verticilo: dois deltas. Na fórmula, o polegar usa letras (A, I, E, V) e os demais dedos usam números (1, 2, 3, 4).",
+   "fonte": "Apostila Papiloscopista, cap. 4.",
+   "id": "q043"
+  },
+  {
+   "tema": "Noções de Identificação",
+   "topico": "Fórmula datiloscópica",
+   "enunciado": "Em uma ficha datiloscópica, um papiloscopista registrou a fórmula da mão direita como V-4321, representando os dedos polegar, indicador, médio, anular e mínimo.\n\nDe acordo com a notação do sistema de Vucetich, essa fórmula indica que o polegar direito apresenta:",
+   "alts": {
+    "A": "verticilo.",
+    "B": "presilha interna.",
+    "C": "desenho impossível de classificar.",
+    "D": "arco.",
+    "E": "presilha externa."
+   },
+   "gab": "A",
+   "explicacao": "No polegar usam-se letras: A (arco), I (presilha interna), E (presilha externa) e V (verticilo). Nos demais dedos, usam-se números: 1 (arco), 2 (presilha interna), 3 (presilha externa), 4 (verticilo).",
+   "fonte": "Apostila Papiloscopista, cap. 4.",
+   "id": "q044"
+  },
+  {
+   "tema": "Noções de Identificação",
+   "topico": "Lei 12.037/2009 — identificação criminal",
+   "enunciado": "Um indivíduo preso em flagrante apresentou carteira de identidade original, em bom estado de conservação e sem rasuras. A autoridade policial quis colher suas impressões digitais para o processo de identificação criminal.\n\nSegundo a Lei nº 12.037/2009, o civilmente identificado:",
+   "alts": {
+    "A": "não será submetido à identificação criminal, salvo nas hipóteses previstas na própria lei.",
+    "B": "só será identificado criminalmente se for reincidente.",
+    "C": "não pode, em nenhuma hipótese, ser identificado criminalmente.",
+    "D": "será identificado criminalmente apenas por ordem do Ministério Público.",
+    "E": "será sempre submetido à identificação criminal."
+   },
+   "gab": "A",
+   "explicacao": "Regra: o civilmente identificado não é submetido à identificação criminal, salvo nas hipóteses do art. 3º (documento com rasura, documentos conflitantes, essencialidade para a investigação por despacho judicial etc.).",
+   "fonte": "Lei 12.037/2009, art. 1º e art. 3º.",
+   "id": "q045"
+  },
+  {
+   "tema": "Noções de Identificação",
+   "topico": "Identificação criminal — processos",
+   "enunciado": "A identificação criminal de um preso, quando cabível, deve seguir o previsto em lei. Considere as afirmativas.\n\nI. A identificação criminal inclui os processos datiloscópico e fotográfico.\nII. A fotografia do identificado pode ser juntada aos autos do inquérito.\nIII. A identificação criminal é dispensada para todos os crimes, ainda que o documento apresentado tenha rasura.\n\nEstá(ão) correta(s):",
+   "alts": {
+    "A": "apenas I.",
+    "B": "apenas II.",
+    "C": "apenas I e II.",
+    "D": "apenas II e III.",
+    "E": "I, II e III."
+   },
+   "gab": "C",
+   "explicacao": "I e II estão de acordo com a Lei 12.037/2009. A III é falsa: a rasura do documento é hipótese em que a identificação criminal é admitida.",
+   "fonte": "Lei 12.037/2009, arts. 3º e 5º.",
+   "id": "q046"
+  },
+  {
+   "tema": "Criminalística e Documentoscopia",
+   "topico": "Princípio de Locard",
+   "enunciado": "Em um homicídio, o perito localizou fibras têxteis da roupa do suspeito sobre a vítima e vestígios biológicos da vítima na camisa do suspeito. O fato foi explicado pela doutrina da criminalística com base em princípio clássico.\n\nO princípio mencionado é o da:",
+   "alts": {
+    "A": "identidade genética, segundo o qual cada indivíduo tem DNA único.",
+    "B": "irretroatividade da lei penal, que protege o réu.",
+    "C": "legalidade penal, que impede a prova ilícita.",
+    "D": "presunção de inocência, que protege o acusado durante o processo.",
+    "E": "troca de Locard: todo contato entre duas superfícies deixa marcas recíprocas."
+   },
+   "gab": "E",
+   "explicacao": "Princípio de Locard (ou da troca): quem age no local do crime leva algo dele e deixa algo de si. É base conceitual da coleta de vestígios.",
+   "fonte": "Apostila Papiloscopista, cap. 7 (criminalística).",
+   "id": "q047"
+  },
+  {
+   "tema": "Criminalística e Documentoscopia",
+   "topico": "Local de crime — preservação",
+   "enunciado": "Ao chegar a uma residência onde ocorreu um latrocínio, a primeira equipe policial isolou a área, impediu a entrada de curiosos e aguardou os peritos, sem mexer nos objetos.\n\nA conduta tem fundamento no CPP, que determina à autoridade policial, assim que tiver conhecimento da infração penal:",
+   "alts": {
+    "A": "aguardar requisição do Ministério Público para qualquer providência.",
+    "B": "dirigir-se ao local, providenciando para que não se alterem o estado e a conservação das coisas até a chegada dos peritos criminais.",
+    "C": "dispensar a perícia quando houver confissão.",
+    "D": "colher apenas depoimentos, deixando o local a cargo do proprietário.",
+    "E": "remover os objetos do local e guardá-los na delegacia antes da perícia."
+   },
+   "gab": "B",
+   "explicacao": "CPP, art. 6º, I: a autoridade deve dirigir-se ao local e preservar o estado das coisas até a chegada dos peritos. A confissão não supre o exame de corpo de delito (art. 158).",
+   "fonte": "CPP, arts. 6º, I, e 158.",
+   "id": "q048"
+  },
+  {
+   "tema": "Criminalística e Documentoscopia",
+   "topico": "Cadeia de custódia — conceito",
+   "enunciado": "A Lei nº 13.964/2019 introduziu no CPP os arts. 158-A a 158-F, que tratam da cadeia de custódia.\n\nNos termos da lei, cadeia de custódia é:",
+   "alts": {
+    "A": "a custódia do preso em delegacia até a audiência de custódia.",
+    "B": "o regime de cumprimento de pena em estabelecimento de segurança máxima.",
+    "C": "a sequência de órgãos que compõem a segurança pública.",
+    "D": "o laudo final produzido pelo perito oficial.",
+    "E": "o conjunto de procedimentos que mantém e documenta a história cronológica do vestígio coletado em locais ou em vítimas de crimes, para rastrear sua posse e manuseio."
+   },
+   "gab": "E",
+   "explicacao": "Cadeia de custódia (art. 158-A): documentar a história cronológica do vestígio, da preservação do local ao descarte, para garantir a integridade da prova.",
+   "fonte": "CPP, art. 158-A.",
+   "id": "q049"
+  },
+  {
+   "tema": "Criminalística e Documentoscopia",
+   "topico": "Cadeia de custódia — etapas",
+   "enunciado": "Um perito descreveu o percurso de um vestígio: reconhecimento, isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento e descarte.\n\nEssa sequência corresponde:",
+   "alts": {
+    "A": "às fases da audiência de instrução.",
+    "B": "às etapas do rastreamento do vestígio na cadeia de custódia, previstas no art. 158-B do CPP.",
+    "C": "aos graus de jurisdição.",
+    "D": "às fases do inquérito policial.",
+    "E": "às fases do processo penal de rito sumário."
+   },
+   "gab": "B",
+   "explicacao": "O art. 158-B enumera as etapas da cadeia de custódia, do reconhecimento ao descarte.",
+   "fonte": "CPP, art. 158-B.",
+   "id": "q050"
+  },
+  {
+   "tema": "Ciências Forenses e Medicina Legal",
+   "topico": "Exame de corpo de delito",
+   "enunciado": "Em um crime que deixou vestígios, o investigado confessou a autoria durante o interrogatório e a autoridade pretendeu dispensar o exame de corpo de delito.\n\nDe acordo com o CPP, nessa hipótese:",
+   "alts": {
+    "A": "o exame é indispensável, direto ou indireto, e a confissão não pode supri-lo.",
+    "B": "o exame é dispensável quando há confissão.",
+    "C": "o exame é facultativo para crimes de menor potencial ofensivo.",
+    "D": "o exame só é exigido nos crimes contra a vida.",
+    "E": "o exame pode ser feito por qualquer pessoa, sem diploma."
+   },
+   "gab": "A",
+   "explicacao": "CPP, art. 158: quando a infração deixa vestígios, o exame de corpo de delito é indispensável, direto ou indireto, e a confissão do acusado não o supre.",
+   "fonte": "CPP, art. 158.",
+   "id": "q051"
+  },
+  {
+   "tema": "Ciências Forenses e Medicina Legal",
+   "topico": "Perito oficial",
+   "enunciado": "A perícia oficial é regulada pelo CPP. Segundo o art. 159, o exame de corpo de delito e outras perícias serão realizados por:",
+   "alts": {
+    "A": "qualquer pessoa de confiança do delegado.",
+    "B": "perito oficial, portador de diploma de curso superior.",
+    "C": "dois peritos sem formação, indicados pelo juiz.",
+    "D": "apenas médicos, em qualquer caso.",
+    "E": "assistentes técnicos indicados pela defesa, somente."
+   },
+   "gab": "B",
+   "explicacao": "O art. 159 exige perito oficial, portador de diploma de curso superior. Na falta, duas pessoas idôneas com diploma superior, preferencialmente na área específica (§ 1º).",
+   "fonte": "CPP, art. 159, caput e § 1º.",
+   "id": "q052"
+  },
+  {
+   "tema": "Noções de Medicina e Odontologia Legal",
+   "topico": "Tanatologia — rigidez cadavérica",
+   "enunciado": "Ao examinar um cadáver encontrado em via pública, o médico-legista verificou rigidez já instalada na mandíbula e no pescoço, ainda incipiente nos membros inferiores.\n\nO achado é compatível com a Lei de Nysten, segundo a qual a rigidez cadavérica:",
+   "alts": {
+    "A": "desaparece antes de se instalar o resfriamento.",
+    "B": "só ocorre depois da putrefação.",
+    "C": "instala-se simultaneamente em todo o corpo.",
+    "D": "instala-se dos membros inferiores para a cabeça.",
+    "E": "instala-se da cabeça para os pés (sentido cranio-caudal)."
+   },
+   "gab": "E",
+   "explicacao": "Lei de Nysten: a rigidez cadavérica começa pelos músculos da mastigação e do pescoço e desce para o tronco e os membros, seguindo o sentido cranio-caudal.",
+   "fonte": "Apostila Papiloscopista, cap. 5–6 (tanatologia).",
+   "id": "q053"
+  },
+  {
+   "tema": "Noções de Medicina e Odontologia Legal",
+   "topico": "Tanatologia — fenômenos",
+   "enunciado": "Os fenômenos cadavéricos auxiliam a estimar o tempo de morte. Considere os fenômenos a seguir.\n\nI. Algor mortis.\nII. Livor mortis (hipóstases).\nIII. Rigor mortis.\n\nSão fenômenos cadavéricos abióticos consecutivos (mediatos):",
+   "alts": {
+    "A": "apenas I.",
+    "B": "apenas I e II.",
+    "C": "apenas II e III.",
+    "D": "apenas I e III.",
+    "E": "I, II e III."
+   },
+   "gab": "E",
+   "explicacao": "Algor mortis (resfriamento), livor mortis (manchas de hipóstase) e rigor mortis (rigidez) são fenômenos abióticos consecutivos, que antecedem a putrefação.",
+   "fonte": "Apostila Papiloscopista, cap. 5–6.",
+   "id": "q054"
+  },
+  {
+   "tema": "Noções de Medicina e Odontologia Legal",
+   "topico": "Odontologia legal — dentição",
+   "enunciado": "A odontologia legal contribui para a identificação de cadáveres carbonizados ou esqueletizados, por meio da comparação de arcadas dentárias com prontuários odontológicos.\n\nSobre a dentição humana, é correto afirmar que o adulto possui, em condições normais:",
+   "alts": {
+    "A": "24 dentes, sendo 12 por arcada.",
+    "B": "20 dentes permanentes.",
+    "C": "28 dentes, sendo 14 por arcada.",
+    "D": "36 dentes, sendo 18 por arcada.",
+    "E": "32 dentes permanentes, sendo 16 por arcada."
+   },
+   "gab": "E",
+   "explicacao": "A dentição permanente completa tem 32 dentes (16 por arcada). A dentição decídua (de leite) tem 20 dentes.",
+   "fonte": "Apostila Papiloscopista, cap. 5.",
+   "id": "q055"
+  },
+  {
+   "tema": "Biologia",
+   "topico": "DNA — estrutura",
+   "enunciado": "Em laboratório de genética forense, um perito explicou a um estagiário a composição do DNA e a diferença em relação ao RNA.\n\nSobre as moléculas, é correto afirmar que:",
+   "alts": {
+    "A": "o DNA é formado por fita simples e o RNA, por fita dupla, em todas as situações.",
+    "B": "a adenina pareia com a guanina e a citosina pareia com a timina.",
+    "C": "o açúcar do DNA é a ribose e o do RNA é a desoxirribose.",
+    "D": "o DNA possui as bases adenina, timina, citosina e guanina; no RNA a timina é substituída por uracila.",
+    "E": "o DNA possui a base uracila e o RNA possui a base timina."
+   },
+   "gab": "D",
+   "explicacao": "DNA: açúcar desoxirribose; bases A, T, C, G (A pareia com T; C pareia com G). RNA: açúcar ribose; uracila no lugar da timina.",
+   "fonte": "Apostila Papiloscopista, cap. 1 (Biologia).",
+   "id": "q056"
+  },
+  {
+   "tema": "Biologia",
+   "topico": "DNA forense — PCR",
+   "enunciado": "Em amostra mínima de sangue coletada em local de crime, o laboratório precisou multiplicar fragmentos específicos do DNA para possibilitar a análise de marcadores genéticos.\n\nA técnica utilizada para essa amplificação é a:",
+   "alts": {
+    "A": "PCR (reação em cadeia da polimerase).",
+    "B": "espectrometria de massas.",
+    "C": "eletroforese em papel, que amplifica o DNA.",
+    "D": "cromatografia gasosa.",
+    "E": "microscopia de comparação."
+   },
+   "gab": "A",
+   "explicacao": "A PCR amplifica trechos específicos do DNA, o que permite estudar marcadores (como os STR) em amostras diminutas ou degradadas.",
+   "fonte": "Apostila Papiloscopista, cap. 1 e 6.",
+   "id": "q057"
+  },
+  {
+   "tema": "Química",
+   "topico": "Revelação de impressões — reagentes",
+   "enunciado": "Em uma perícia, o papiloscopista precisou revelar impressões latentes em uma folha de papel, deixadas pelo contato com os dedos. A ninidrina é reagente usado nesse tipo de superfície porque:",
+   "alts": {
+    "A": "é um vapor que polimeriza sobre superfícies não porosas.",
+    "B": "reage com óleos minerais, produzindo fluorescência branca.",
+    "C": "é um pó magnético que adere a superfícies lisas.",
+    "D": "reage com aminoácidos presentes no suor, produzindo coloração arroxeada.",
+    "E": "reage somente com sangue, produzindo luminescência."
+   },
+   "gab": "D",
+   "explicacao": "Ninidrina: reage com aminoácidos do suor em superfícies porosas (papel), produzindo cor arroxeada (púrpura de Ruhemann). Vapor de cianoacrilato: superfícies não porosas.",
+   "fonte": "Apostila Papiloscopista, cap. 3–4.",
+   "id": "q058"
+  },
+  {
+   "tema": "Química",
+   "topico": "Luminol",
+   "enunciado": "Em um local de crime lavado, o perito pulverizou luminol sobre o piso e observou luminescência azulada em alguns pontos.\n\nEsse teste é utilizado como:",
+   "alts": {
+    "A": "técnica de revelação de impressões em papel.",
+    "B": "método para determinar o grupo sanguíneo.",
+    "C": "prova conclusiva da presença de sangue humano.",
+    "D": "teste de identificação de drogas ilícitas.",
+    "E": "teste de presunção da presença de sangue, que exige confirmação laboratorial."
+   },
+   "gab": "E",
+   "explicacao": "O luminol é teste de orientação (presuntivo): detecta vestígios de sangue, mas outras substâncias podem reagir. A confirmação e a identificação da espécie dependem de exames laboratoriais.",
+   "fonte": "Apostila Papiloscopista, cap. 3 e 7.",
+   "id": "q059"
+  },
+  {
+   "tema": "Física",
+   "topico": "Física — velocidade",
+   "enunciado": "Em perícia de acidente de trânsito, um veículo foi registrado a 72 km/h.\n\nA velocidade desse veículo, em m/s, é:",
+   "alts": {
+    "A": "20 m/s.",
+    "B": "30 m/s.",
+    "C": "25 m/s.",
+    "D": "10 m/s.",
+    "E": "15 m/s."
+   },
+   "gab": "A",
+   "explicacao": "Para converter km/h em m/s, divide-se por 3,6: 72 ÷ 3,6 = 20 m/s.",
+   "fonte": "Apostila Papiloscopista, cap. 2 (Física).",
+   "id": "q060"
+  },
+  {
+   "tema": "Física",
+   "topico": "Física — Leis de Newton",
+   "enunciado": "Em reconstituição de colisão, um veículo que se movia em linha reta continuou o movimento por alguns metros mesmo após o motorista frear.\n\nO fenômeno é explicado pela:",
+   "alts": {
+    "A": "lei da gravitação universal, que só se aplica a astros.",
+    "B": "terceira lei de Newton (ação e reação).",
+    "C": "primeira lei de Newton (inércia): o corpo tende a manter seu estado de movimento.",
+    "D": "segunda lei de Newton, que não envolve massa.",
+    "E": "lei de Ohm."
+   },
+   "gab": "C",
+   "explicacao": "Primeira lei de Newton: sem força resultante, o corpo mantém o repouso ou o movimento retilíneo uniforme. A frenagem leva tempo e distância por causa da inércia.",
+   "fonte": "Apostila Papiloscopista, cap. 2.",
+   "id": "q061"
+  },
+  {
+   "tema": "Criminologia e Vitimologia",
+   "topico": "Criminologia — escolas",
+   "enunciado": "A Criminologia moderna costuma ser dividida em escolas. A obra “Dos Delitos e das Penas” (1764), que criticou penas cruéis e defendeu legalidade e proporcionalidade, é associada à:",
+   "alts": {
+    "A": "Escola de Chicago.",
+    "B": "Criminologia crítica marxista.",
+    "C": "Escola Clássica, de Beccaria.",
+    "D": "Escola Positiva, de Lombroso.",
+    "E": "Teoria do etiquetamento."
+   },
+   "gab": "C",
+   "explicacao": "Cesare Beccaria é o marco da Escola Clássica. A Escola Positiva (Lombroso, Ferri e Garofalo) estuda o criminoso e suas causas.",
+   "fonte": "Apostila Papiloscopista, cap. 8.",
+   "id": "q062"
+  },
+  {
+   "tema": "Criminologia e Vitimologia",
+   "topico": "Vitimologia",
+   "enunciado": "Ao tratar da vitimologia, a doutrina atribui a Benjamin Mendelsohn a expressão “vitimologia” e a classificação das vítimas pelo grau de contribuição para o crime.\n\nPara a vitimologia, a vítima:",
+   "alts": {
+    "A": "responde sempre penalmente pelo crime sofrido.",
+    "B": "é sempre cúmplice do agente.",
+    "C": "pode ser estudada quanto ao papel que desempenha no fenômeno criminal, inclusive em sua proteção e assistência.",
+    "D": "é irrelevante para a compreensão do crime.",
+    "E": "tem dever jurídico de provocar a autoridade."
+   },
+   "gab": "C",
+   "explicacao": "A vitimologia estuda a vítima, sua relação com o agressor, suas características e a proteção devida. Isso não significa culpabilizar a vítima.",
+   "fonte": "Apostila Papiloscopista, cap. 8.",
+   "id": "q063"
+  },
+  {
+   "tema": "Criminologia e Vitimologia",
+   "topico": "Janelas quebradas",
+   "enunciado": "Prefeitura de uma capital adotou política de manutenção rigorosa de espaços públicos, com reparo imediato de vidros quebrados e limpeza de pichações, na crença de que a desordem visível estimula crimes mais graves.\n\nA política baseia-se na:",
+   "alts": {
+    "A": "teoria da anomia, de Durkheim.",
+    "B": "teoria das janelas quebradas (broken windows).",
+    "C": "teoria do criminoso nato, de Lombroso.",
+    "D": "teoria da associação diferencial, de Sutherland.",
+    "E": "teoria do etiquetamento (labelling approach)."
+   },
+   "gab": "B",
+   "explicacao": "A teoria das janelas quebradas (Wilson e Kelling, 1982) sustenta que sinais de desordem pequenos e não tratados favorecem o aumento da criminalidade.",
+   "fonte": "Apostila Papiloscopista, cap. 8.",
+   "id": "q064"
+  },
+  {
+   "tema": "Criminologia Digital",
+   "topico": "Lei 12.737/2012",
+   "enunciado": "Um técnico, sem autorização, invadiu o computador de colega, protegido por senha, para obter dados. Em relação à tipificação penal, o ato corresponde:",
+   "alts": {
+    "A": "a crime de invasão de dispositivo informático, previsto no art. 154-A do Código Penal.",
+    "B": "a fato atípico, pois não há lei sobre crimes informáticos no Brasil.",
+    "C": "apenas a infração disciplinar.",
+    "D": "a crime de dano, previsto no art. 163, que absorve necessariamente a invasão.",
+    "E": "a contravenção penal, prevista na Lei das Contravenções Penais."
+   },
+   "gab": "A",
+   "explicacao": "A Lei 12.737/2012 (Lei Carolina Dieckmann) inseriu o art. 154-A no CP: invadir dispositivo informático alheio, conectado ou não à rede, mediante violação indevida de mecanismo de segurança, para obter, adulterar ou destruir dados.",
+   "fonte": "CP, art. 154-A (Lei 12.737/2012).",
+   "id": "q065"
+  },
+  {
+   "tema": "Criminologia Digital",
+   "topico": "Marco Civil da Internet — registros",
+   "enunciado": "Na investigação de crime praticado pela internet, a autoridade precisou requisitar judicialmente os registros de conexão de um usuário ao provedor de conexão.\n\nSegundo a Lei nº 12.965/2014 (Marco Civil da Internet), o provedor de conexão deve manter os registros de conexão pelo prazo de:",
+   "alts": {
+    "A": "trinta dias.",
+    "B": "cinco anos.",
+    "C": "dois anos.",
+    "D": "um ano.",
+    "E": "seis meses."
+   },
+   "gab": "D",
+   "explicacao": "Registros de conexão: guarda de 1 ano pelo provedor de conexão (art. 13). Registros de acesso a aplicações: 6 meses pelo provedor de aplicações (art. 15). A requisição desses dados depende de ordem judicial.",
+   "fonte": "Lei 12.965/2014, arts. 13 e 15.",
+   "id": "q066"
   }
  ],
  "cards": [
@@ -923,6 +1323,148 @@
    "qids": [
     "q040",
     "q041"
+   ]
+  },
+  {
+   "id": "c20",
+   "tema": "Noções de Identificação",
+   "titulo": "Datiloscopia: princípios e tipos",
+   "pontos": [
+    "Princípios: perenidade, imutabilidade, variabilidade, classificabilidade.",
+    "Vucetich: arco (sem delta), presilha interna (delta à direita), presilha externa (delta à esquerda), verticilo (dois deltas).",
+    "Polegar em letras (A, I, E, V); demais dedos em números (1 a 4)."
+   ],
+   "qids": [
+    "q042",
+    "q043",
+    "q044"
+   ]
+  },
+  {
+   "id": "c21",
+   "tema": "Noções de Identificação",
+   "titulo": "Identificação criminal (Lei 12.037/2009)",
+   "pontos": [
+    "Civilmente identificado: não se submete à identificação criminal, salvo art. 3º.",
+    "Inclui processos datiloscópico e fotográfico."
+   ],
+   "qids": [
+    "q045",
+    "q046"
+   ]
+  },
+  {
+   "id": "c22",
+   "tema": "Criminalística e Documentoscopia",
+   "titulo": "Local de crime e cadeia de custódia",
+   "pontos": [
+    "CPP, art. 6º, I: preservar o local até a chegada dos peritos.",
+    "Cadeia de custódia (arts. 158-A a 158-F): histórico cronológico do vestígio.",
+    "Etapas: reconhecimento, isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento, descarte.",
+    "Princípio de Locard: todo contato deixa marcas."
+   ],
+   "qids": [
+    "q047",
+    "q048",
+    "q049",
+    "q050"
+   ]
+  },
+  {
+   "id": "c23",
+   "tema": "Ciências Forenses e Medicina Legal",
+   "titulo": "Perícia no CPP",
+   "pontos": [
+    "Art. 158: exame de corpo de delito indispensável nos crimes que deixam vestígios; confissão não supre.",
+    "Art. 159: perito oficial com diploma de curso superior."
+   ],
+   "qids": [
+    "q051",
+    "q052"
+   ]
+  },
+  {
+   "id": "c24",
+   "tema": "Noções de Medicina e Odontologia Legal",
+   "titulo": "Tanatologia e odontologia legal",
+   "pontos": [
+    "Fenômenos abióticos: algor, livor, rigor mortis.",
+    "Lei de Nysten: rigidez cranio-caudal.",
+    "Dentição permanente: 32 dentes; decídua: 20."
+   ],
+   "qids": [
+    "q053",
+    "q054",
+    "q055"
+   ]
+  },
+  {
+   "id": "c25",
+   "tema": "Biologia",
+   "titulo": "DNA e PCR",
+   "pontos": [
+    "DNA: A-T, C-G; açúcar desoxirribose. RNA: uracila e ribose.",
+    "PCR amplifica trechos do DNA; STR são marcadores usados em identificação."
+   ],
+   "qids": [
+    "q056",
+    "q057"
+   ]
+  },
+  {
+   "id": "c26",
+   "tema": "Química",
+   "titulo": "Reagentes para impressões e sangue",
+   "pontos": [
+    "Ninidrina: aminoácidos, papel (púrpura).",
+    "Cianoacrilato: superfícies não porosas.",
+    "Luminol: teste presuntivo de sangue."
+   ],
+   "qids": [
+    "q058",
+    "q059"
+   ]
+  },
+  {
+   "id": "c27",
+   "tema": "Física",
+   "titulo": "Física aplicada à perícia",
+   "pontos": [
+    "km/h para m/s: dividir por 3,6.",
+    "1ª lei de Newton: inércia."
+   ],
+   "qids": [
+    "q060",
+    "q061"
+   ]
+  },
+  {
+   "id": "c28",
+   "tema": "Criminologia e Vitimologia",
+   "titulo": "Criminologia e vitimologia",
+   "pontos": [
+    "Beccaria: Escola Clássica (1764).",
+    "Escola Positiva: Lombroso, Ferri e Garofalo.",
+    "Mendelsohn: vitimologia.",
+    "Janelas quebradas: Wilson e Kelling (1982)."
+   ],
+   "qids": [
+    "q062",
+    "q063",
+    "q064"
+   ]
+  },
+  {
+   "id": "c29",
+   "tema": "Criminologia Digital",
+   "titulo": "Crimes cibernéticos",
+   "pontos": [
+    "Art. 154-A do CP (Lei 12.737/2012): invasão de dispositivo informático.",
+    "Marco Civil: conexão 1 ano; acesso a aplicações 6 meses."
+   ],
+   "qids": [
+    "q065",
+    "q066"
    ]
   }
  ],

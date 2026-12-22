@@ -179,11 +179,22 @@ CARDS_RAW = [
  (CT,"Contabilidade: patrimônio e competência",["Ativo = Passivo + PL.","Competência: reconhece pelo fato gerador, não pelo caixa."],("patrimonial","competência")),
  (AC,"Realidade do Acre e Administração",["Capital: Rio Branco; Cruzeiro do Sul é polo do Juruá.","Funções administrativas: planejar, organizar, dirigir, controlar."],("Capital","Funções")),
 ]
+exec(open(pathlib.Path(__file__).resolve().parent/'banco_pap.py',encoding='utf-8').read())
 cards=[]
 for n,(tema,tit,pts,tops) in enumerate(CARDS_RAW):
     qi=ids(tema,*tops)
     if tema==AC: qi=qi+ids(NA,"Funções")
     cards.append(dict(id=f"c{n+1}", tema=tema, titulo=tit, pontos=pts, qids=[f"q{i+1:03d}" for i in qi]))
+import random, re
+_r = random.Random(2027)
+for x in Q:
+    vals = list(x["alts"].values())
+    if any(re.match(r"(apenas|I,|I e|II e|somente)", v) for v in vals):
+        continue  # alternativas dependem da ordem (I, II, III): nao embaralhar
+    certa = x["alts"][x["gab"]]
+    _r.shuffle(vals)
+    x["alts"] = dict(zip("ABCDE", vals))
+    x["gab"] = "ABCDE"[vals.index(certa)]
 for i,x in enumerate(Q): x["id"]=f"q{i+1:03d}"
 red=[
  dict(tema="O papel da investigação policial no combate à violência no Acre", comando="Redija um texto dissertativo, de 20 a 30 linhas, sobre a importância da investigação policial para a segurança pública. Aborde: (1) a função da polícia civil; (2) os desafios regionais; (3) uma proposta de melhoria."),
