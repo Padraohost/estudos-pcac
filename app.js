@@ -299,7 +299,16 @@ async function abrirVideo(t) {
   v.addEventListener('timeupdate', () => { if (Date.now() - posT > 5000) { posT = Date.now(); guardarPos(v); } if (t.fim && v.currentTime >= t.fim - 1 && !v.dataset.fim) { v.dataset.fim = 1; v.pause(); $('#vInfo').textContent = 'Fim do trecho de hoje. Toque em Concluir.'; } });
   v.addEventListener('ratechange', () => { });
   v.addEventListener('ended', () => { marcar(t.id, true); });
-  v.addEventListener('error', async () => { if (tentou++ > 2) { $('#vInfo').textContent = 'Erro ao carregar o vídeo. Confira se o login do Google está ativo.'; return; } const em = v.currentTime || inicio; await pedirToken(); carregar(em); });
+  v.addEventListener('error', async () => {
+    if (tentou++ > 0) {
+      const cod = v.error ? v.error.code : '?'; let diag = '';
+      try { const r = await fetch(`https://www.googleapis.com/drive/v3/files/${t.drive}?alt=media`, { headers: { Authorization: 'Bearer ' + TOK, Range: 'bytes=0-1023' } }); diag = 'Drive respondeu ' + r.status; if (!r.ok) { const j = await r.json().catch(() => ({})); diag += ' — ' + ((j.error && (j.error.message || j.error.status)) || ''); } else diag += ' (o arquivo é lido, então o problema é o formato/codec do navegador)'; } catch (e) { diag = 'Falha de rede ao consultar o Drive: ' + e.message; }
+      $('#vInfo').innerHTML = `Erro ao carregar o vídeo (código ${cod}). ${esc(diag)}.<br><button class="sec" id="mPrev" style="margin-top:6px">Abrir no player do Drive</button>`;
+      $('#mPrev').onclick = () => { v.pause(); v.removeAttribute('src'); v.outerHTML = `<iframe class="pdf" allow="autoplay; fullscreen" src="https://drive.google.com/file/d/${t.drive}/preview"></iframe>`; };
+      return;
+    }
+    const em = v.currentTime || inicio; carregar(em);
+  });
   document.querySelectorAll('.vel [data-v]').forEach(b => b.onclick = () => { VEL = parseFloat(b.dataset.v); localStorage.setItem('pcac_vel', VEL); v.playbackRate = VEL; document.querySelectorAll('.vel [data-v]').forEach(x => x.classList.toggle('sel', x === b)); });
   $('#mMenos').onclick = () => v.currentTime = Math.max(0, v.currentTime - 10);
   $('#mMais').onclick = () => v.currentTime += 10;
