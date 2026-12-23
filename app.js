@@ -294,7 +294,8 @@ async function abrirVideo(t) {
     <button class="sec" id="mMenos">−10s</button><button class="sec" id="mMais">+10s</button><button class="ok" id="mFeito">Concluir</button></div>
     <div class="peq mut" id="vInfo" style="margin-top:6px">${t.fim ? `Trecho de hoje: ${fmtSeg(iniDef)} a ${fmtSeg(t.fim)}` : ''}</div>`);
   const v = $('#vid'); let tentou = 0;
-  const carregar = (em) => { v.src = `https://www.googleapis.com/drive/v3/files/${t.drive}?alt=media&access_token=${encodeURIComponent(TOK)}`; v.addEventListener('loadedmetadata', function f() { v.currentTime = em; v.playbackRate = VEL; v.removeEventListener('loadedmetadata', f); v.play().catch(() => { }); }); };
+  if ('serviceWorker' in navigator) { try { await Promise.race([navigator.serviceWorker.ready, new Promise(r => setTimeout(r, 3000))]); } catch { } }
+  const carregar = (em) => { const viaSW = !!(navigator.serviceWorker && navigator.serviceWorker.controller); v.src = viaSW ? `${location.pathname.replace(/[^/]*$/, '')}_drive/${t.drive}?t=${encodeURIComponent(TOK)}` : `https://www.googleapis.com/drive/v3/files/${t.drive}?alt=media&access_token=${encodeURIComponent(TOK)}`; v.addEventListener('loadedmetadata', function f() { v.currentTime = em; v.playbackRate = VEL; v.removeEventListener('loadedmetadata', f); v.play().catch(() => { }); }); };
   carregar(inicio);
   v.addEventListener('timeupdate', () => { if (Date.now() - posT > 5000) { posT = Date.now(); guardarPos(v); } if (t.fim && v.currentTime >= t.fim - 1 && !v.dataset.fim) { v.dataset.fim = 1; v.pause(); $('#vInfo').textContent = 'Fim do trecho de hoje. Toque em Concluir.'; } });
   v.addEventListener('ratechange', () => { });
@@ -513,3 +514,5 @@ async function sincronizar(forca) {
 }
 
 iniciar();
+
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => { });
