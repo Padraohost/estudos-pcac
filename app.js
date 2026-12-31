@@ -15,6 +15,8 @@ const fmtData = d => { const x = new Date(d); return DIAS[x.getDay()] + ' ' + St
 
 let CFG = {}, CAT = { aulas: [], a_classificar: [] }, PROP = { capitulos: [], cadernos: [] }, BANCO = { questoes: [], cards: [], redacoes: [] };
 let ST = vazio(), PLANO = null, TASKS = [], POR_ID = {}, ABA = 'hoje';
+// Receita Federal (data/receita.json): bloco extra de 45 min e a fase só da Receita depois da PC-AC. IDs próprios (rf:...), não mexe nos da PC-AC.
+let RF = { extra: {}, fase: {} };
 
 function vazio() { return { v: 1, done: {}, pos: {}, quiz: {}, revdia: {}, sims: [], reds: [], cfg: {}, cfgt: 0, t: 0 }; }
 function carregarLocal() { try { return Object.assign(vazio(), JSON.parse(localStorage.getItem(LS) || '{}')); } catch { return vazio(); } }
@@ -30,6 +32,7 @@ async function iniciar() {
   CAT = await json('data/catalog.json', CAT);
   PROP = await json('data/materiais_proprios.json', PROP);
   BANCO = await json('data/questoes.json', BANCO);
+  RF = await json('data/receita.json', RF);
   ST = carregarLocal();
   document.querySelectorAll('#abas button').forEach(b => b.onclick = () => { ABA = b.dataset.aba; render(); });
   $('#modalFechar').onclick = fecharModal;
@@ -40,7 +43,11 @@ async function iniciar() {
   initGIS();
   document.addEventListener('visibilitychange', () => { if (!document.hidden) sincronizar(true); });
 }
-function recalcular() { TASKS = construirTarefas(); POR_ID = {}; TASKS.forEach(t => POR_ID[t.id] = t); PLANO = montarPlano(); }
+function recalcular() {
+  TASKS = construirTarefas(); POR_ID = {}; TASKS.forEach(t => POR_ID[t.id] = t); PLANO = montarPlano();
+  // tarefas da Receita só entram no índice (para o histórico de feitos); o progresso da PC-AC continua contando só as da PC-AC
+  for (const d of PLANO.dias) for (const b of d.blocos) for (const t of b.tarefas) if (t.kind === 'rf' && !POR_ID[t.id]) POR_ID[t.id] = t;
+}
 
 /* ---------------- tarefas ---------------- */
 function partir(t, max = 95) {
@@ -160,7 +167,28 @@ function montarPlano() {
       blk.min = blk.tarefas.reduce((s, t) => s + t.min, 0);
       dobra.blocos.push(blk);
     }
+    // Receita: bloco extra de 45 min, fora das horas da PC-AC (se não der, pula; não empurra a PC-AC)
+    const ex = (RF.extra || {})[ymd(d)];
+    if (ex) {
+      const min = RF.extraMin || 45;
+      dobra.blocos.push({ id: 'r', nome: 'Receita (extra)', ini: '', fim: '', min, temaFoco: ex.tema,
+        tarefas: [{ id: 'rf:' + ymd(d), kind: 'rf', tema: ex.tema, titulo: ex.titulo, sub: 'Receita Federal · bloco extra; se não der hoje, pule', min }] });
+    }
     dias.push(dobra);
+  }
+  // Receita: depois da PC-AC, os dias da fase só da Receita (até a prova dela)
+  if (RF.prova) {
+    const ini = dia0(Math.max(hojeD, addDias(exame, 1))), provaRF = dia0(RF.prova);
+    for (let d = ini; d <= provaRF; d = addDias(d, 1)) {
+      const f = (RF.fase || {})[ymd(d)]; if (!f) continue;
+      const dobra = { data: d, tipo: f.tipo, rf: true, blocos: [] };
+      for (const b of blocos) {
+        const its = f.itens.filter(x => x.b === b.id); if (!its.length) continue;
+        const tarefas = its.map((x, i) => ({ id: 'rf:' + ymd(d) + ':' + b.id + i, kind: 'rf', tema: x.tema, titulo: x.titulo, sub: 'Receita Federal', min: x.min }));
+        dobra.blocos.push({ id: b.id, nome: b.nome, ini: b.ini, fim: b.fim, tarefas, temaFoco: its[0].tema, min: tarefas.reduce((s, t) => s + t.min, 0) });
+      }
+      dias.push(dobra);
+    }
   }
   const sobra = restante();
   return { dias, sobraMin: sobra, alvo, exame, porTema };
@@ -179,7 +207,9 @@ function feitosPorDia() {
 function render() {
   document.querySelectorAll('#abas button').forEach(b => b.classList.toggle('ativa', b.dataset.aba === ABA));
   const dias = Math.max(0, Math.ceil((dia0(CFG.prova || '2027-02-28') - dia0(new Date())) / 864e5));
-  $('#contagem').textContent = `prova em ${dias} dias · ${(CFG.prova || '').split('-').reverse().join('/')}`;
+  let cont = `prova em ${dias} dias · ${(CFG.prova || '').split('-').reverse().join('/')}`;
+  if (RF.prova) { const drf = Math.max(0, Math.ceil((dia0(RF.prova) - dia0(new Date())) / 864e5)); cont = `PC-AC em ${dias} dias · Receita em ${drf} dias`; }
+  $('#contagem').textContent = cont;
   const v = { hoje: vHoje, cronograma: vCronograma, aulas: vAulas, revisao: vRevisao, simulado: vSimulado, progresso: vProgresso }[ABA] || vHoje;
   const alvoEl = $('#app'); alvoEl.innerHTML = ''; v(alvoEl);
   location.hash = ABA;
@@ -217,13 +247,13 @@ function vHoje(el) {
   if (PLANO.sobraMin > 0 && !PLANO.dias.length) aviso += `<div class="erro">Não há mais dias até a prova.</div>`;
   const folga = PLANO.dias.length ? '' : '';
   el.innerHTML = `${aviso}
-  <div class="card"><div class="linha"><h2 style="margin:0">Hoje, ${fmtData(h)}</h2><span class="espaco"></span><span class="tag">${d ? ({ estudo: 'dia de estudo', simulado: 'dia de simulado + redação', revisao: 'fase final: revisão e simulados', vespera: 'véspera da prova' }[d.tipo]) : 'sem plano'}</span></div>
+  <div class="card"><div class="linha"><h2 style="margin:0">Hoje, ${fmtData(h)}</h2><span class="espaco"></span><span class="tag">${d ? (d.rf ? 'Receita · ' + ({ estudo: 'dia de estudo', simulado: 'simulado FGV + discursiva', revisao: 'só resumos e erros', vespera: 'véspera da prova', prova: 'dia da prova' }[d.tipo] || d.tipo) : ({ estudo: 'dia de estudo', simulado: 'dia de simulado + redação', revisao: 'fase final: revisão e simulados', vespera: 'véspera da prova' }[d.tipo])) : 'sem plano'}</span></div>
     <div class="peq mut" style="margin:6px 0">Conteúdo novo concluído: ${pct}% · hoje você já fez ${fmtMin(mFeito)} · faltam ${fmtMin(PLANO.sobraMin)} de conteúdo novo</div>
     <div class="barra"><i style="width:${pct}%"></i></div>
     <div class="peq mut" style="margin-top:8px">Não deu para estudar ontem? Sem problema: o que ficou para trás já foi reorganizado nos próximos dias, é só seguir daqui.</div></div>`;
   if (!d) { el.innerHTML += '<p class="vazio">Sem tarefas hoje.</p>'; return; }
   for (const b of d.blocos) {
-    el.innerHTML += `<div class="card bloco ${b.id}"><div class="linha"><h3>${b.nome} <span class="mut">${b.ini}–${b.fim}</span></h3><span class="espaco"></span><span class="tag ${b.id}">${fmtMin(b.min)}</span></div>${b.tarefas.map(t => htmlTarefa(t)).join('') || '<div class="vazio">Livre</div>'}</div>`;
+    el.innerHTML += `<div class="card bloco ${b.id}"><div class="linha"><h3>${b.nome} <span class="mut">${b.ini ? b.ini + '–' + b.fim : 'horário livre'}</span></h3><span class="espaco"></span><span class="tag ${b.id}">${fmtMin(b.min)}</span></div>${b.tarefas.map(t => htmlTarefa(t)).join('') || '<div class="vazio">Livre</div>'}</div>`;
   }
   if (feitos.length) el.innerHTML += `<div class="card"><h3>Já feito hoje</h3>${feitos.map(f => `<div class="sub">✓ ${esc(f.titulo)} · ${fmtMin(f.min)}</div>`).join('')}</div>`;
   const prox = PLANO.dias.slice(1, 3);
@@ -235,12 +265,12 @@ function vHoje(el) {
 function vCronograma(el) {
   const passados = feitosPorDia(), hojeK = ymd(new Date());
   let html = `<div class="card"><b>Visão geral</b><div class="peq mut">Conteúdo novo termina por volta de ${fmtData(PLANO.alvo)}; depois, revisão e simulados até ${fmtData(addDias(PLANO.exame, -1))}.
-    Tudo o que você não fizer num dia vai para os próximos automaticamente.</div></div><h2>Dias já feitos</h2>`;
+    Tudo o que você não fizer num dia vai para os próximos automaticamente.${RF.prova ? `<br>Receita Federal: bloco extra de 45 min de segunda a sábado até 13/02 (se não der, pule; ele não empurra a PC-AC); depois da PC-AC, de 01/03 a 20/03, as horas vão para a Receita, com prova em ${fmtData(RF.prova)}.` : ''}</div></div><h2>Dias já feitos</h2>`;
   const ks = Object.keys(passados).sort();
   html += ks.length ? ks.map(k => `<div class="dia"><b>${k.split('-').reverse().slice(0, 2).join('/')}</b><span class="espaco peq mut">${passados[k].length} tarefas · ${fmtMin(passados[k].reduce((s, x) => s + x.min, 0))}</span></div>`).join('') : '<div class="vazio peq">Ainda nada concluído.</div>';
   html += '<h2>Próximos dias</h2>';
   html += PLANO.dias.map(d => { const k = ymd(d.data); const foco = d.blocos.map(b => b.temaFoco || (b.tarefas[0] && b.tarefas[0].tema) || '').filter(Boolean).join(' · '); const tot = d.blocos.reduce((s, b) => s + b.min, 0);
-    return `<details class="card"><summary class="${k === hojeK ? 'hoje' : ''}"><b>${fmtData(d.data)}</b> <span class="tag">${d.tipo}</span> <span class="peq mut">${esc(foco)} · ${fmtMin(tot)}</span></summary>${d.blocos.map(b => `<h3 style="margin-top:10px">${b.nome} ${b.ini}–${b.fim}</h3>${b.tarefas.map(t => `<div class="sub">• ${esc(t.titulo)} <span class="mut">(${fmtMin(t.min)})</span></div>`).join('')}`).join('')}</details>`; }).join('');
+    return `<details class="card"><summary class="${k === hojeK ? 'hoje' : ''}"><b>${fmtData(d.data)}</b> <span class="tag">${d.tipo}</span> <span class="peq mut">${esc(foco)} · ${fmtMin(tot)}</span></summary>${d.blocos.map(b => `<h3 style="margin-top:10px">${b.nome} ${b.ini ? b.ini + '–' + b.fim : '(horário livre)'}</h3>${b.tarefas.map(t => `<div class="sub">• ${esc(t.titulo)} <span class="mut">(${fmtMin(t.min)})</span></div>`).join('')}`).join('')}</details>`; }).join('');
   el.innerHTML = html;
 }
 

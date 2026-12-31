@@ -1,0 +1,792 @@
+{
+ "_sobre": "Receita Federal (Analista-Tributário, FGV), conforme o plano v8. Bloco extra de 45 min (seg a sáb, 04/01 a 13/02) e fase só da Receita (01/03 a 21/03). Não mexe nos blocos da PC-AC.",
+ "prova": "2027-03-21",
+ "extraMin": 45,
+ "extra": {
+  "2027-01-04": {
+   "tema": "Direito Tributário",
+   "titulo": "Dir. Tributário: competência tributária"
+  },
+  "2027-01-05": {
+   "tema": "Legislação Tributária",
+   "titulo": "Leg. Tributária: Imposto de Renda (pessoa física)"
+  },
+  "2027-01-06": {
+   "tema": "Legislação Aduaneira",
+   "titulo": "Leg. Aduaneira: jurisdição aduaneira"
+  },
+  "2027-01-07": {
+   "tema": "Inglês",
+   "titulo": "Inglês: vocabulário e estruturas, 1 texto"
+  },
+  "2027-01-08": {
+   "tema": "Fluência em Dados",
+   "titulo": "Fluência em Dados: conceitos, análise, governança e qualidade"
+  },
+  "2027-01-09": {
+   "tema": "Administração Pública",
+   "titulo": "Adm. Pública: fundamentos e funções da administração"
+  },
+  "2027-01-11": {
+   "tema": "Direito Tributário",
+   "titulo": "Dir. Tributário: limitações ao poder de tributar e imunidades"
+  },
+  "2027-01-12": {
+   "tema": "Legislação Tributária",
+   "titulo": "Leg. Tributária: Imposto de Renda (pessoa jurídica)"
+  },
+  "2027-01-13": {
+   "tema": "Legislação Aduaneira",
+   "titulo": "Leg. Aduaneira: controle aduaneiro e despacho"
+  },
+  "2027-01-14": {
+   "tema": "Inglês",
+   "titulo": "Inglês: ideias principais e secundárias, 2 textos"
+  },
+  "2027-01-15": {
+   "tema": "Fluência em Dados",
+   "titulo": "Fluência em Dados: bancos de dados e SQL"
+  },
+  "2027-01-16": {
+   "tema": "Administração Pública",
+   "titulo": "Adm. Pública: governança pública e governo digital"
+  },
+  "2027-01-18": {
+   "tema": "Direito Tributário",
+   "titulo": "Dir. Tributário: tributos, conceito e espécies"
+  },
+  "2027-01-19": {
+   "tema": "Legislação Tributária",
+   "titulo": "Leg. Tributária: CSLL"
+  },
+  "2027-01-20": {
+   "tema": "Legislação Aduaneira",
+   "titulo": "Leg. Aduaneira: regimes aduaneiros especiais e áreas especiais"
+  },
+  "2027-01-21": {
+   "tema": "Inglês",
+   "titulo": "Inglês: informações implícitas e inferências, 2 textos"
+  },
+  "2027-01-22": {
+   "tema": "Fluência em Dados",
+   "titulo": "Fluência em Dados: IA generativa, ética e riscos"
+  },
+  "2027-01-23": {
+   "tema": "Administração Pública",
+   "titulo": "Adm. Pública: ciclo de políticas públicas"
+  },
+  "2027-01-25": {
+   "tema": "Direito Tributário",
+   "titulo": "Dir. Tributário: legislação tributária, vigência, aplicação e interpretação"
+  },
+  "2027-01-26": {
+   "tema": "Legislação Tributária",
+   "titulo": "Leg. Tributária: PIS/Pasep e Cofins"
+  },
+  "2027-01-27": {
+   "tema": "Legislação Aduaneira",
+   "titulo": "Leg. Aduaneira: tributos no comércio exterior"
+  },
+  "2027-01-28": {
+   "tema": "Inglês",
+   "titulo": "Inglês: relações entre textos, 2 textos"
+  },
+  "2027-01-29": {
+   "tema": "Fluência em Dados",
+   "titulo": "Fluência em Dados: segurança da informação aplicada a dados"
+  },
+  "2027-01-30": {
+   "tema": "Finanças Públicas",
+   "titulo": "Finanças Públicas: funções econômicas do Estado e financiamento"
+  },
+  "2027-02-01": {
+   "tema": "Direito Tributário",
+   "titulo": "Dir. Tributário: obrigação tributária e fato gerador"
+  },
+  "2027-02-02": {
+   "tema": "Legislação Tributária",
+   "titulo": "Leg. Tributária: IPI"
+  },
+  "2027-02-03": {
+   "tema": "Legislação Aduaneira",
+   "titulo": "Leg. Aduaneira: infrações e penalidades"
+  },
+  "2027-02-04": {
+   "tema": "Direito Tributário",
+   "titulo": "Dir. Tributário: sujeição passiva e responsabilidade"
+  },
+  "2027-02-05": {
+   "tema": "Legislação Tributária",
+   "titulo": "Leg. Tributária: IOF e ITR"
+  },
+  "2027-02-06": {
+   "tema": "Legislação Aduaneira",
+   "titulo": "Leg. Aduaneira: processos administrativos, facilitação do comércio e OEA"
+  },
+  "2027-02-08": {
+   "tema": "Direito Tributário",
+   "titulo": "Dir. Tributário: crédito tributário e lançamento"
+  },
+  "2027-02-09": {
+   "tema": "Legislação Tributária",
+   "titulo": "Leg. Tributária: CBS e Imposto Seletivo (reforma tributária)"
+  },
+  "2027-02-10": {
+   "tema": "Direito Tributário",
+   "titulo": "Dir. Tributário: suspensão, extinção e exclusão do crédito; garantias e administração tributária"
+  },
+  "2027-02-11": {
+   "tema": "Legislação Tributária",
+   "titulo": "Leg. Tributária: Simples Nacional"
+  },
+  "2027-02-12": {
+   "tema": "Direito Previdenciário",
+   "titulo": "Previdenciário: RGPS, segurados e benefícios"
+  },
+  "2027-02-13": {
+   "tema": "Direito Previdenciário",
+   "titulo": "Previdenciário: financiamento da seguridade social"
+  }
+ },
+ "fase": {
+  "2027-03-01": {
+   "tipo": "estudo",
+   "itens": [
+    {
+     "b": "m",
+     "tema": "Inglês",
+     "titulo": "Inglês: 3 textos no estilo FGV",
+     "min": 90
+    },
+    {
+     "b": "t",
+     "tema": "Direito Tributário e Previdenciário",
+     "titulo": "CTN: competência e limitações",
+     "min": 60
+    },
+    {
+     "b": "t",
+     "tema": "Legislação Tributária",
+     "titulo": "IR pessoa física",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Legislação Aduaneira",
+     "titulo": "Jurisdição aduaneira",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Contabilidade Geral",
+     "titulo": "Contab.: estrutura patrimonial",
+     "min": 30
+    }
+   ]
+  },
+  "2027-03-02": {
+   "tipo": "estudo",
+   "itens": [
+    {
+     "b": "m",
+     "tema": "Fluência em Dados",
+     "titulo": "Fluência em Dados: análise, governança e qualidade",
+     "min": 90
+    },
+    {
+     "b": "t",
+     "tema": "Direito Tributário e Previdenciário",
+     "titulo": "CTN: espécies tributárias",
+     "min": 60
+    },
+    {
+     "b": "t",
+     "tema": "Legislação Tributária",
+     "titulo": "IR pessoa jurídica",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Legislação Aduaneira",
+     "titulo": "Controle aduaneiro e despacho",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Contabilidade Geral",
+     "titulo": "Contab.: lançamentos",
+     "min": 30
+    }
+   ]
+  },
+  "2027-03-03": {
+   "tipo": "estudo",
+   "itens": [
+    {
+     "b": "m",
+     "tema": "Língua Portuguesa",
+     "titulo": "Português FGV: interpretação e coesão",
+     "min": 90
+    },
+    {
+     "b": "t",
+     "tema": "Direito Tributário e Previdenciário",
+     "titulo": "CTN: legislação tributária",
+     "min": 60
+    },
+    {
+     "b": "t",
+     "tema": "Legislação Tributária",
+     "titulo": "CSLL",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Legislação Aduaneira",
+     "titulo": "Regimes aduaneiros especiais",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Contabilidade Geral",
+     "titulo": "Contab.: balanço patrimonial",
+     "min": 30
+    }
+   ]
+  },
+  "2027-03-04": {
+   "tipo": "estudo",
+   "itens": [
+    {
+     "b": "m",
+     "tema": "Administração Pública",
+     "titulo": "Adm. Pública e Finanças Públicas",
+     "min": 90
+    },
+    {
+     "b": "t",
+     "tema": "Direito Tributário e Previdenciário",
+     "titulo": "CTN: obrigação e fato gerador",
+     "min": 60
+    },
+    {
+     "b": "t",
+     "tema": "Legislação Tributária",
+     "titulo": "PIS/Pasep e Cofins",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Legislação Aduaneira",
+     "titulo": "Áreas especiais (ZFM etc.)",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Contabilidade Geral",
+     "titulo": "Contab.: DRE",
+     "min": 30
+    }
+   ]
+  },
+  "2027-03-05": {
+   "tipo": "estudo",
+   "itens": [
+    {
+     "b": "m",
+     "tema": "Raciocínio Lógico e Estatística",
+     "titulo": "RLM e Estatística FGV",
+     "min": 90
+    },
+    {
+     "b": "t",
+     "tema": "Direito Tributário e Previdenciário",
+     "titulo": "CTN: responsabilidade",
+     "min": 60
+    },
+    {
+     "b": "t",
+     "tema": "Legislação Tributária",
+     "titulo": "IPI",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Legislação Aduaneira",
+     "titulo": "Tributos no comércio exterior",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Contabilidade Geral",
+     "titulo": "Contab.: estoques",
+     "min": 30
+    }
+   ]
+  },
+  "2027-03-06": {
+   "tipo": "estudo",
+   "itens": [
+    {
+     "b": "m",
+     "tema": "Direito Constitucional",
+     "titulo": "Constitucional: tributação e orçamento (arts. 145–169)",
+     "min": 90
+    },
+    {
+     "b": "t",
+     "tema": "Direito Tributário e Previdenciário",
+     "titulo": "CTN: crédito e lançamento",
+     "min": 60
+    },
+    {
+     "b": "t",
+     "tema": "Legislação Tributária",
+     "titulo": "IOF e ITR",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Legislação Aduaneira",
+     "titulo": "Infrações e penalidades",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Contabilidade Geral",
+     "titulo": "Contab.: ativo imobilizado e depreciação",
+     "min": 30
+    }
+   ]
+  },
+  "2027-03-07": {
+   "tipo": "simulado",
+   "itens": [
+    {
+     "b": "m",
+     "tema": "Simulado",
+     "titulo": "Simulado FGV da Receita: 60 básicas, 3h",
+     "min": 180
+    },
+    {
+     "b": "t",
+     "tema": "Simulado",
+     "titulo": "Correção, 1h30",
+     "min": 90
+    },
+    {
+     "b": "n",
+     "tema": "Direito Tributário e Previdenciário",
+     "titulo": "Discursiva de Dir. Tributário e Previdenciário (20 a 30 linhas), 1h",
+     "min": 60
+    }
+   ]
+  },
+  "2027-03-08": {
+   "tipo": "estudo",
+   "itens": [
+    {
+     "b": "m",
+     "tema": "Inglês",
+     "titulo": "Inglês: 3 textos no estilo FGV",
+     "min": 90
+    },
+    {
+     "b": "t",
+     "tema": "Direito Tributário e Previdenciário",
+     "titulo": "CTN: suspensão e extinção",
+     "min": 60
+    },
+    {
+     "b": "t",
+     "tema": "Legislação Tributária",
+     "titulo": "CBS e Imposto Seletivo",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Legislação Aduaneira",
+     "titulo": "Processos administrativos aduaneiros",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Contabilidade Geral",
+     "titulo": "Contab.: provisões",
+     "min": 30
+    }
+   ]
+  },
+  "2027-03-09": {
+   "tipo": "estudo",
+   "itens": [
+    {
+     "b": "m",
+     "tema": "Fluência em Dados",
+     "titulo": "Fluência em Dados: bancos de dados, SQL e IA",
+     "min": 90
+    },
+    {
+     "b": "t",
+     "tema": "Direito Tributário e Previdenciário",
+     "titulo": "CTN: exclusão, garantias e administração",
+     "min": 60
+    },
+    {
+     "b": "t",
+     "tema": "Legislação Tributária",
+     "titulo": "Simples Nacional",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Legislação Aduaneira",
+     "titulo": "Facilitação do comércio e OEA",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Contabilidade Geral",
+     "titulo": "Contab.: DFC",
+     "min": 30
+    }
+   ]
+  },
+  "2027-03-10": {
+   "tipo": "estudo",
+   "itens": [
+    {
+     "b": "m",
+     "tema": "Língua Portuguesa",
+     "titulo": "Português FGV: gramática",
+     "min": 90
+    },
+    {
+     "b": "t",
+     "tema": "Direito Tributário e Previdenciário",
+     "titulo": "Previdenciário: RGPS",
+     "min": 60
+    },
+    {
+     "b": "t",
+     "tema": "Legislação Tributária",
+     "titulo": "Questões FGV: IR",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Legislação Aduaneira",
+     "titulo": "Questões FGV: despacho e regimes",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Contabilidade Geral",
+     "titulo": "Questões FGV",
+     "min": 30
+    }
+   ]
+  },
+  "2027-03-11": {
+   "tipo": "estudo",
+   "itens": [
+    {
+     "b": "m",
+     "tema": "Direito Administrativo",
+     "titulo": "Administrativo: revisão FGV",
+     "min": 90
+    },
+    {
+     "b": "t",
+     "tema": "Direito Tributário e Previdenciário",
+     "titulo": "Previdenciário: custeio",
+     "min": 60
+    },
+    {
+     "b": "t",
+     "tema": "Legislação Tributária",
+     "titulo": "Questões FGV: PIS, Cofins e IPI",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Legislação Aduaneira",
+     "titulo": "Questões FGV: tributos e penalidades",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Contabilidade Geral",
+     "titulo": "Questões FGV",
+     "min": 30
+    }
+   ]
+  },
+  "2027-03-12": {
+   "tipo": "estudo",
+   "itens": [
+    {
+     "b": "m",
+     "tema": "Administração Pública",
+     "titulo": "Adm. Pública: governança e governo digital",
+     "min": 90
+    },
+    {
+     "b": "t",
+     "tema": "Direito Tributário e Previdenciário",
+     "titulo": "Questões FGV: CTN parte 1",
+     "min": 60
+    },
+    {
+     "b": "t",
+     "tema": "Legislação Tributária",
+     "titulo": "Questões FGV: CBS e IS",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Legislação Aduaneira",
+     "titulo": "Revisão: regimes especiais",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Contabilidade Geral",
+     "titulo": "Questões FGV",
+     "min": 30
+    }
+   ]
+  },
+  "2027-03-13": {
+   "tipo": "estudo",
+   "itens": [
+    {
+     "b": "m",
+     "tema": "Raciocínio Lógico e Estatística",
+     "titulo": "RLM e Estatística FGV",
+     "min": 90
+    },
+    {
+     "b": "t",
+     "tema": "Direito Tributário e Previdenciário",
+     "titulo": "Questões FGV: CTN parte 2",
+     "min": 60
+    },
+    {
+     "b": "t",
+     "tema": "Legislação Tributária",
+     "titulo": "Questões FGV: Simples",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Legislação Aduaneira",
+     "titulo": "Revisão: infrações",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Contabilidade Geral",
+     "titulo": "Questões FGV",
+     "min": 30
+    }
+   ]
+  },
+  "2027-03-14": {
+   "tipo": "simulado",
+   "itens": [
+    {
+     "b": "m",
+     "tema": "Simulado",
+     "titulo": "Simulado FGV da Receita: 60 básicas, 3h",
+     "min": 180
+    },
+    {
+     "b": "t",
+     "tema": "Simulado",
+     "titulo": "Correção, 1h30",
+     "min": 90
+    },
+    {
+     "b": "n",
+     "tema": "Direito Tributário e Previdenciário",
+     "titulo": "Discursiva de Dir. Tributário e Previdenciário (20 a 30 linhas), 1h",
+     "min": 60
+    }
+   ]
+  },
+  "2027-03-15": {
+   "tipo": "estudo",
+   "itens": [
+    {
+     "b": "m",
+     "tema": "Inglês",
+     "titulo": "Inglês: 3 textos no estilo FGV",
+     "min": 90
+    },
+    {
+     "b": "t",
+     "tema": "Direito Tributário e Previdenciário",
+     "titulo": "Questões FGV: Previdenciário",
+     "min": 60
+    },
+    {
+     "b": "t",
+     "tema": "Legislação Tributária",
+     "titulo": "Revisão: IR e CSLL",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Legislação Aduaneira",
+     "titulo": "Questões mistas FGV",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Contabilidade Geral",
+     "titulo": "Questões FGV",
+     "min": 30
+    }
+   ]
+  },
+  "2027-03-16": {
+   "tipo": "estudo",
+   "itens": [
+    {
+     "b": "m",
+     "tema": "Fluência em Dados",
+     "titulo": "Fluência em Dados: segurança da informação",
+     "min": 90
+    },
+    {
+     "b": "t",
+     "tema": "Direito Tributário e Previdenciário",
+     "titulo": "Discursiva: tema de CTN",
+     "min": 60
+    },
+    {
+     "b": "t",
+     "tema": "Legislação Tributária",
+     "titulo": "Revisão: reforma tributária",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Legislação Aduaneira",
+     "titulo": "Questões mistas FGV",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Contabilidade Geral",
+     "titulo": "Questões FGV",
+     "min": 30
+    }
+   ]
+  },
+  "2027-03-17": {
+   "tipo": "estudo",
+   "itens": [
+    {
+     "b": "m",
+     "tema": "Língua Portuguesa",
+     "titulo": "Português FGV: questões mistas",
+     "min": 90
+    },
+    {
+     "b": "t",
+     "tema": "Direito Tributário e Previdenciário",
+     "titulo": "Questões mistas FGV",
+     "min": 60
+    },
+    {
+     "b": "t",
+     "tema": "Legislação Tributária",
+     "titulo": "Questões mistas FGV",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Legislação Aduaneira",
+     "titulo": "Revisão de erros",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Contabilidade Geral",
+     "titulo": "Questões FGV",
+     "min": 30
+    }
+   ]
+  },
+  "2027-03-18": {
+   "tipo": "estudo",
+   "itens": [
+    {
+     "b": "m",
+     "tema": "Básicos (revisão FGV)",
+     "titulo": "Básicos: questões mistas FGV",
+     "min": 90
+    },
+    {
+     "b": "t",
+     "tema": "Direito Tributário e Previdenciário",
+     "titulo": "Revisão de erros",
+     "min": 60
+    },
+    {
+     "b": "t",
+     "tema": "Legislação Tributária",
+     "titulo": "Revisão de erros",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Legislação Aduaneira",
+     "titulo": "Revisão de erros",
+     "min": 60
+    },
+    {
+     "b": "n",
+     "tema": "Contabilidade Geral",
+     "titulo": "Revisão de erros",
+     "min": 30
+    }
+   ]
+  },
+  "2027-03-19": {
+   "tipo": "revisao",
+   "itens": [
+    {
+     "b": "m",
+     "tema": "Revisão",
+     "titulo": "Só resumos e erros anotados, 3h no máximo",
+     "min": 180
+    }
+   ]
+  },
+  "2027-03-20": {
+   "tipo": "vespera",
+   "itens": [
+    {
+     "b": "m",
+     "tema": "Descanso",
+     "titulo": "Descanso. Conferir o local de prova e separar documento e caneta",
+     "min": 0
+    }
+   ]
+  },
+  "2027-03-21": {
+   "tipo": "prova",
+   "itens": [
+    {
+     "b": "m",
+     "tema": "Prova",
+     "titulo": "Prova da Receita: básicos e discursiva 8h–12h; específicos 15h–19h (horário de Brasília)",
+     "min": 0
+    }
+   ]
+  }
+ }
+}
