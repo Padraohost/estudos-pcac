@@ -20,8 +20,8 @@ h2{margin:18px 0 8px;font-size:18px}h3{margin:0 0 6px;font-size:15px}
 .linha{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.espaco{flex:1}
 .mut{color:var(--mut)}.peq{font-size:12.5px}
 .tag{display:inline-block;font-size:11.5px;padding:2px 8px;border-radius:99px;background:var(--card2);border:1px solid var(--linha);color:var(--mut)}
-.tag.m{border-color:#6ab6ff55;color:#9ccbff}.tag.t{border-color:#ffc65c55;color:#ffd98e}.tag.n{border-color:#b58cff55;color:#d3b9ff}.tag.r{border-color:#38d27a55;color:#8ee6b3}
-.bloco{border-left:4px solid var(--linha)}.bloco.m{border-left-color:#6ab6ff}.bloco.t{border-left-color:#ffc65c}.bloco.n{border-left-color:#b58cff}.bloco.r{border-left-color:#38d27a}
+.tag.m{border-color:#6ab6ff55;color:#9ccbff}.tag.t{border-color:#ffc65c55;color:#ffd98e}.tag.n{border-color:#b58cff55;color:#d3b9ff}.tag.r{border-color:#38d27a55;color:#8ee6b3}.tag.q{border-color:#ff6b8155;color:#ffa3b2}
+.bloco{border-left:4px solid var(--linha)}.bloco.m{border-left-color:#6ab6ff}.bloco.t{border-left-color:#ffc65c}.bloco.n{border-left-color:#b58cff}.bloco.r{border-left-color:#38d27a}.bloco.q{border-left-color:#ff6b81}
 .tarefa{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--linha)}
 .tarefa:first-of-type{border-top:0}
 .tarefa input[type=checkbox]{width:20px;height:20px;margin-top:2px;accent-color:var(--ok)}

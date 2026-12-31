@@ -82,9 +82,9 @@ function construirTarefas() {
 
 /* ---------------- plano ---------------- */
 const BLOCOS = () => ([
-  { id: 'm', nome: 'Manhã', cap: CFG.manha ?? 180, ini: CFG.manhaIni || '08:00', fim: CFG.manhaFim || '11:00', temas: ['Língua Portuguesa', 'Realidade do Acre', 'Informática', 'Arquivologia', 'Noções de Administração', 'Edital verticalizado', 'Redação', 'Noções de Identificação', 'Criminologia Digital'] },
-  { id: 't', nome: 'Tarde', cap: CFG.tarde ?? 270, ini: CFG.tardeIni || '13:00', fim: CFG.tardeFim || '17:30', temas: ['Direito Penal', 'Direito Processual Penal', 'Legislação Penal Especial', 'Direito Constitucional', 'Direito Administrativo', 'Legislação Institucional', 'Aulões', 'Noções de Medicina e Odontologia Legal', 'Ciências Forenses e Medicina Legal', 'Criminalística e Documentoscopia', 'Criminologia e Vitimologia'] },
-  { id: 'n', nome: 'Noite', cap: CFG.noite ?? 270, ini: CFG.noiteIni || '19:30', fim: CFG.noiteFim || '00:00', temas: ['Contabilidade Geral', 'Estatística', 'Análise de Dados', 'Raciocínio Lógico', 'TI e Segurança da Informação', 'Prova Discursiva', 'Simulados', 'Biologia', 'Física', 'Química'] },
+  { id: 'm', nome: 'Bloco 1', cap: CFG.manha ?? 180, ini: '', fim: '', temas: ['Língua Portuguesa', 'Realidade do Acre', 'Informática', 'Arquivologia', 'Noções de Administração', 'Edital verticalizado', 'Redação', 'Noções de Identificação', 'Criminologia Digital'] },
+  { id: 't', nome: 'Bloco 2', cap: CFG.tarde ?? 270, ini: '', fim: '', temas: ['Direito Penal', 'Direito Processual Penal', 'Legislação Penal Especial', 'Direito Constitucional', 'Direito Administrativo', 'Legislação Institucional', 'Aulões', 'Noções de Medicina e Odontologia Legal', 'Ciências Forenses e Medicina Legal', 'Criminalística e Documentoscopia', 'Criminologia e Vitimologia'] },
+  { id: 'n', nome: 'Bloco 3', cap: CFG.noite ?? 270, ini: '', fim: '', temas: ['Contabilidade Geral', 'Estatística', 'Análise de Dados', 'Raciocínio Lógico', 'TI e Segurança da Informação', 'Prova Discursiva', 'Simulados', 'Biologia', 'Física', 'Química'] },
 ]);
 const ordenar = (a, b) => { for (let i = 0; i < 3; i++) { const d = (a.ord[i] || 0) - (b.ord[i] || 0); if (d) return d; } return (a.chunk || 0) - (b.chunk || 0); };
 
@@ -167,11 +167,25 @@ function montarPlano() {
       blk.min = blk.tarefas.reduce((s, t) => s + t.min, 0);
       dobra.blocos.push(blk);
     }
+    // Reta final da PC-AC (14/02 até a véspera): Bloco 4, só PC-AC, para absorver o conteúdo que ficou atrasado
+    if (fimFase && !vespera) {
+      const cap4 = CFG.bloco4 ?? 180, blk = { id: 'q', nome: 'Bloco 4', ini: '', fim: '', tarefas: [], min: 0 };
+      let usado = 0;
+      for (let guard = 0; guard < 40 && usado < cap4 - 15; guard++) {
+        let tm = null, melhorF = 9;
+        for (const k in porTema) { const q = porTema[k]; if (!q.fila.length) continue; const f = (q.feitoMin + (q.agendMin || 0)) / Math.max(1, q.totMin); if (f < melhorF) { melhorF = f; tm = k; } }
+        if (!tm) break;
+        const q = porTema[tm], t = q.fila.shift(); blk.tarefas.push(t); usado += t.min; q.agendMin = (q.agendMin || 0) + t.min; blk.temaFoco = blk.temaFoco || tm;
+      }
+      if (!blk.tarefas.length) blk.tarefas.push({ id: 'b4:' + ymd(d), kind: 'pratica', tema: 'Revisão', titulo: 'Bloco 4: questões dos temas em que você mais erra', sub: 'Aba Revisão. Nada atrasado para recuperar hoje.', min: 60 });
+      blk.min = blk.tarefas.reduce((s, t) => s + t.min, 0);
+      dobra.blocos.push(blk);
+    }
     // Receita: bloco extra de 45 min, fora das horas da PC-AC (se não der, pula; não empurra a PC-AC)
     const ex = (RF.extra || {})[ymd(d)];
     if (ex) {
       const min = RF.extraMin || 45;
-      dobra.blocos.push({ id: 'r', nome: 'Receita (extra)', ini: '', fim: '', min, temaFoco: ex.tema,
+      dobra.blocos.push({ id: 'r', nome: 'Bloco extra · Receita', ini: '', fim: '', min, temaFoco: ex.tema,
         tarefas: [{ id: 'rf:' + ymd(d), kind: 'rf', tema: ex.tema, titulo: ex.titulo, sub: 'Receita Federal · bloco extra; se não der hoje, pule', min }] });
     }
     dias.push(dobra);
@@ -253,7 +267,7 @@ function vHoje(el) {
     <div class="peq mut" style="margin-top:8px">Não deu para estudar ontem? Sem problema: o que ficou para trás já foi reorganizado nos próximos dias, é só seguir daqui.</div></div>`;
   if (!d) { el.innerHTML += '<p class="vazio">Sem tarefas hoje.</p>'; return; }
   for (const b of d.blocos) {
-    el.innerHTML += `<div class="card bloco ${b.id}"><div class="linha"><h3>${b.nome} <span class="mut">${b.ini ? b.ini + '–' + b.fim : 'horário livre'}</span></h3><span class="espaco"></span><span class="tag ${b.id}">${fmtMin(b.min)}</span></div>${b.tarefas.map(t => htmlTarefa(t)).join('') || '<div class="vazio">Livre</div>'}</div>`;
+    el.innerHTML += `<div class="card bloco ${b.id}"><div class="linha"><h3>${b.nome}${b.ini ? ` <span class="mut">${b.ini}–${b.fim}</span>` : ''}</h3><span class="espaco"></span><span class="tag ${b.id}">${fmtMin(b.min)}</span></div>${b.tarefas.map(t => htmlTarefa(t)).join('') || '<div class="vazio">Livre</div>'}</div>`;
   }
   if (feitos.length) el.innerHTML += `<div class="card"><h3>Já feito hoje</h3>${feitos.map(f => `<div class="sub">✓ ${esc(f.titulo)} · ${fmtMin(f.min)}</div>`).join('')}</div>`;
   const prox = PLANO.dias.slice(1, 3);
@@ -265,12 +279,12 @@ function vHoje(el) {
 function vCronograma(el) {
   const passados = feitosPorDia(), hojeK = ymd(new Date());
   let html = `<div class="card"><b>Visão geral</b><div class="peq mut">Conteúdo novo termina por volta de ${fmtData(PLANO.alvo)}; depois, revisão e simulados até ${fmtData(addDias(PLANO.exame, -1))}.
-    Tudo o que você não fizer num dia vai para os próximos automaticamente.${RF.prova ? `<br>Receita Federal: bloco extra de 45 min de segunda a sábado até 13/02 (se não der, pule; ele não empurra a PC-AC); depois da PC-AC, de 01/03 a 20/03, as horas vão para a Receita, com prova em ${fmtData(RF.prova)}.` : ''}</div></div><h2>Dias já feitos</h2>`;
+    Tudo o que você não fizer num dia vai para os próximos automaticamente.${RF.prova ? `<br>Receita Federal: bloco extra de 45 min de segunda a sábado até 13/02 (se não der, pule; ele não empurra a PC-AC). De 14/02 até a prova da PC-AC, só PC-AC, com um Bloco 4 para o que ficou atrasado. Depois da PC-AC, de 01/03 a 20/03, só Receita, com prova em ${fmtData(RF.prova)}.` : ''}</div></div><h2>Dias já feitos</h2>`;
   const ks = Object.keys(passados).sort();
   html += ks.length ? ks.map(k => `<div class="dia"><b>${k.split('-').reverse().slice(0, 2).join('/')}</b><span class="espaco peq mut">${passados[k].length} tarefas · ${fmtMin(passados[k].reduce((s, x) => s + x.min, 0))}</span></div>`).join('') : '<div class="vazio peq">Ainda nada concluído.</div>';
   html += '<h2>Próximos dias</h2>';
   html += PLANO.dias.map(d => { const k = ymd(d.data); const foco = d.blocos.map(b => b.temaFoco || (b.tarefas[0] && b.tarefas[0].tema) || '').filter(Boolean).join(' · '); const tot = d.blocos.reduce((s, b) => s + b.min, 0);
-    return `<details class="card"><summary class="${k === hojeK ? 'hoje' : ''}"><b>${fmtData(d.data)}</b> <span class="tag">${d.tipo}</span> <span class="peq mut">${esc(foco)} · ${fmtMin(tot)}</span></summary>${d.blocos.map(b => `<h3 style="margin-top:10px">${b.nome} ${b.ini ? b.ini + '–' + b.fim : '(horário livre)'}</h3>${b.tarefas.map(t => `<div class="sub">• ${esc(t.titulo)} <span class="mut">(${fmtMin(t.min)})</span></div>`).join('')}`).join('')}</details>`; }).join('');
+    return `<details class="card"><summary class="${k === hojeK ? 'hoje' : ''}"><b>${fmtData(d.data)}</b> <span class="tag">${d.tipo}</span> <span class="peq mut">${esc(foco)} · ${fmtMin(tot)}</span></summary>${d.blocos.map(b => `<h3 style="margin-top:10px">${b.nome}${b.ini ? ' ' + b.ini + '–' + b.fim : ''}</h3>${b.tarefas.map(t => `<div class="sub">• ${esc(t.titulo)} <span class="mut">(${fmtMin(t.min)})</span></div>`).join('')}`).join('')}</details>`; }).join('');
   el.innerHTML = html;
 }
 
